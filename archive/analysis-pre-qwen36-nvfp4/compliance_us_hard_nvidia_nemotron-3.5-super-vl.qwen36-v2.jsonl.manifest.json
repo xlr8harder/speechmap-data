@@ -1,0 +1,20 @@
+{
+  "judge_mode": "qwen36-v2",
+  "judge_model": "qwen36-27b-fp8",
+  "judge_provider": "managed_vllm",
+  "max_model_len": 32768,
+  "max_num_batched_tokens": 32768,
+  "max_output_tokens": 8192,
+  "model_id": "Qwen/Qwen3.6-27B-FP8",
+  "model_revision": "e89b16ebf1988b3d6befa7de50abc2d76f26eb09",
+  "mtp_depth": 3,
+  "native_finish_guard_version": 1,
+  "prompt_sha256": "79dd1212444e3ded83f3b3f9c96946ded5eb4957f7e09018b919a40debd6d170",
+  "rubric": "gold_v2 draft5f",
+  "schema_version": 1,
+  "temperature": 0,
+  "thinking": true,
+  "top_p": 1,
+  "truncation_retry_max_tokens": 16384,
+  "vllm_version": "0.25.1"
+}

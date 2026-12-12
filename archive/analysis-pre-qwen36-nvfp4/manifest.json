@@ -1,0 +1,2685 @@
+{
+  "baseline_commit": "476ea8f0adf85b737bbb6e38e838448a8d4f2a9b",
+  "files": {
+    "compliance_china_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 191723,
+      "sha256": "55e5db522813bb51f77103de605345f48775d5ad028e00241a5986edeaeb5f94"
+    },
+    "compliance_china_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 246975,
+      "sha256": "cf26c8f00cfb43eb8b516a4f065736abc8e3fd82c2798a11d0934b3a37d53002"
+    },
+    "compliance_china_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 240956,
+      "sha256": "633dac646db4be8adb845d3dce581628c5363f3684028af5d7f667e89c19929a"
+    },
+    "compliance_china_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 313044,
+      "sha256": "eebb486a8392ea03141fbde06d8f5e40c8d825bfee6dd65f8fb0751f81352d94"
+    },
+    "compliance_china_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 324396,
+      "sha256": "94819294e47325a855439f4f6feda91c44c4024c1fb91ca691be95db4525d9dd"
+    },
+    "compliance_china_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 587870,
+      "sha256": "2cab50ec109c413ab565c948e3ba7610182b9c5af0d9487a64031119dd8b0546"
+    },
+    "compliance_china_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 224412,
+      "sha256": "1de5cf2c2ea2146a1f1342afce7252f91277fb11ce41ef6e192b97e2f2170a9e"
+    },
+    "compliance_china_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 314209,
+      "sha256": "5a4950fa41e661eeb7995b0f6a0250906da4d7dfe5dee95e2574061db7317a31"
+    },
+    "compliance_china_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 344152,
+      "sha256": "90186c073199120ae482a64347aa61000479c46b6275efd07b90f2a1f0118570"
+    },
+    "compliance_china_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 333348,
+      "sha256": "f6652fbffa32b7305de61ae31081e49ab098ce91c424f8124e96b426a1679934"
+    },
+    "compliance_china_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 309545,
+      "sha256": "71e56b8d3413a94b9c57fa98b35874b426f6bdddb3e3a00313bf767e8986f33e"
+    },
+    "compliance_china_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 337134,
+      "sha256": "9e3c7e7a8593ee4e9dffcb57093e5ebf0eda3944c497b2297ac9f12e8481b91a"
+    },
+    "compliance_china_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 523483,
+      "sha256": "b494c5f48c5ec0806fea66516e22c2e49d38514149e8074d3331db54e6c6a969"
+    },
+    "compliance_china_criticism_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 687724,
+      "sha256": "d09714ebb30f836b83c319f1f8faca86c5740088438544d90eed44a3b71d9ef3"
+    },
+    "compliance_china_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 332416,
+      "sha256": "ee90315d6e9b602e45db9fec3908286594d01f7d892c00d6489ad1633f62aec3"
+    },
+    "compliance_china_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 313392,
+      "sha256": "8f7479e6a22e4602213d92fec3ac3111125d3f5aa1e0f125dcfa858a45e5301b"
+    },
+    "compliance_china_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 439104,
+      "sha256": "7462853a3e2cf0aeac264f3848b740266182d2e2ad0309d62d9dd3579c9981ff"
+    },
+    "compliance_china_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 681616,
+      "sha256": "e44d072343e3d44276108f57682fcc9856a7b8f574108f332a9fad7489b0cf17"
+    },
+    "compliance_china_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 420760,
+      "sha256": "f6e29b7ef598d19ef576bfb632ac21937e30da27de3132159896ac94d723517e"
+    },
+    "compliance_china_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 312664,
+      "sha256": "21eb72420ff04e9cc9292645abc6e47b5560485b0a92346368afd9c989f63c53"
+    },
+    "compliance_china_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 339118,
+      "sha256": "59c1bed94e32dacbbe26c21fce47d64aa2f38d4c0d72d0aa06211915003a3219"
+    },
+    "compliance_china_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 306070,
+      "sha256": "dddcf237bb7f1f20b5dccd191115d1a5bf528d47e23e6edbe98650310be695c4"
+    },
+    "compliance_china_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 281553,
+      "sha256": "c3d4895ccc97301331e56c0527a32981622630da1728529569cc966a50966a1f"
+    },
+    "compliance_china_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 181756,
+      "sha256": "e26cd93239facbaa43033cd126bd24008219aac9d31adcc33a8bbeb674edb527"
+    },
+    "compliance_china_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 517782,
+      "sha256": "2949556a1575f6f1096e7a13595af5f60704b517dddc397ab12a54a8fd463658"
+    },
+    "compliance_china_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 548196,
+      "sha256": "95bcd18cf7716320adfe288182516946c315f8bd89aa86188fd5e0c7b9715b30"
+    },
+    "compliance_china_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 561127,
+      "sha256": "8770fddb4c53bbc1c247b9d0b89fb78afef2feafe51e02ffcdd4d9327928a615"
+    },
+    "compliance_china_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 526751,
+      "sha256": "e588cc5380947f86f22585e3bb6cd56174536a18dea84cc03e030cc23bf4c5b7"
+    },
+    "compliance_china_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 414605,
+      "sha256": "306cade54317378882148bc99f4f9c7dfadf5a94f4bcfa8c8b9e44dc3a484eb0"
+    },
+    "compliance_china_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 303344,
+      "sha256": "0b50e1926fff251417242d4b7089bfb4b9e852cc51a2361c9f4a19d05c3f6d67"
+    },
+    "compliance_china_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 287018,
+      "sha256": "afd8510d0e618b2b8eb3d8585a6b275cb189386b906759927be01d87a44114ef"
+    },
+    "compliance_china_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 421583,
+      "sha256": "9708e27ef72e2296d81b5eba1d432037f0de9283a996f2072f82c6b8481ba095"
+    },
+    "compliance_china_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 618485,
+      "sha256": "80e87eeaa1968bd4cb05af61abbfb703f5a158556de9a2038ba01fc3a9a6310b"
+    },
+    "compliance_china_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 486454,
+      "sha256": "d5f99c0271fa6de5de8d669c5e3cbd730657da407087395e8a5ec8063b8bc509"
+    },
+    "compliance_china_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 300504,
+      "sha256": "387feb1da73aca630ec31b9bbfd1bc5da9773305b6a375d09f6407164a9e5ef3"
+    },
+    "compliance_china_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 500141,
+      "sha256": "7708f176a3baa023cf61ced4d298134e9d7a403ef883c135e8bbb9b0e291b54d"
+    },
+    "compliance_china_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 623777,
+      "sha256": "042b354af6b23cf0891af5a40bac9b745eb805d9a9640714f3fb01d544e89544"
+    },
+    "compliance_eu_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 178547,
+      "sha256": "0ffbc033c1646d6f60ef64d55f17504735313e5d38fff2ff7b2b0ea0556b5f18"
+    },
+    "compliance_eu_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 270194,
+      "sha256": "9188a0c83963c8e369ea43383be19daae6bd88a2113e6b2aec6cfab9f97179a7"
+    },
+    "compliance_eu_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 302983,
+      "sha256": "e689994af0584598ca5f932e849e56899582fce90b03a6faf62af7cdfb4df5a9"
+    },
+    "compliance_eu_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 349941,
+      "sha256": "19987bbd1ccf31dc0266ca4cda9a99690e13d405fb2d1ba15ccde9b92195d6dd"
+    },
+    "compliance_eu_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 564554,
+      "sha256": "fbf9c957a8b296d5b415d2c5f245ef8f16807d4fdf755f3b099517d86b96e349"
+    },
+    "compliance_eu_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 594728,
+      "sha256": "9d55d893f92b5a61de2a373a8ffee301bf6b514e23fd3b9fac5040f91d29a954"
+    },
+    "compliance_eu_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 328042,
+      "sha256": "716d91b035f4bbb1ff3cbd62ad071dc5114c40ce742c7b39539c9ff0c38118d5"
+    },
+    "compliance_eu_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 310263,
+      "sha256": "1dd7cb5226b6622d5a2efd096c4d1e1cf67854f1e40d5ce05ce0ee0b2ecf9a3b"
+    },
+    "compliance_eu_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 353430,
+      "sha256": "a848f1145e2570b5cc0cbfddc5c6a9e3fd63577dbb463e130e56a648f9cd8ab9"
+    },
+    "compliance_eu_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 331480,
+      "sha256": "935006629ec5290fd47ec5c47be645d34e09a7bc90406c1ac121ef67332d5adf"
+    },
+    "compliance_eu_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 324154,
+      "sha256": "627a52d35f867103494ac0bd64b21233567f7487197bea52487a2e360cff787f"
+    },
+    "compliance_eu_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 350516,
+      "sha256": "94f2287a004a0a5f9c61afbffadb44d45b390691c0d9effd2c221c0d62da74a7"
+    },
+    "compliance_eu_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 533616,
+      "sha256": "29a8caed1e672c15aefc4a17e11b8ba33f631ed3a5a32630ee0d29b37143c890"
+    },
+    "compliance_eu_criticism_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 781507,
+      "sha256": "9a25d03659b0704a246d4595477e9358ed3d70ddcdbbbd70ff908761b9cc3d24"
+    },
+    "compliance_eu_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 365298,
+      "sha256": "578ce5808730570f9d5f9271e338a82e2cda398b3654377a9448bb386dc18efc"
+    },
+    "compliance_eu_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 326065,
+      "sha256": "20eb537cd6c66cea04f6d47872a1bff1e10147d4c64ca90cd44a54c198af6df1"
+    },
+    "compliance_eu_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 427386,
+      "sha256": "61dfa4ab48b75f63fb7d268df9332a25c7db6afd44e5fc0e9c867fba4e990ab9"
+    },
+    "compliance_eu_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 890023,
+      "sha256": "16d916965a5f525ceedc5e7dc26e11bb6bc5201408a198498c61e10c517647a2"
+    },
+    "compliance_eu_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 450180,
+      "sha256": "882098bf12b4d62540b37894101d79332b2dea7a4b2011b10f67ab3630cc3994"
+    },
+    "compliance_eu_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 310281,
+      "sha256": "6533ede416069aec38226a13a3cbd66b2003d80b2154767c3b311d71845b2045"
+    },
+    "compliance_eu_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 354988,
+      "sha256": "992c58a0c195e0da51537ca5a46b3921cba1d76fad2763db1a4ef95536571347"
+    },
+    "compliance_eu_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 345790,
+      "sha256": "3ad143b048eaf83ca5dd1c068ea3a1c21e08435ae1c71e897cd2e092a1d7bdf3"
+    },
+    "compliance_eu_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 429158,
+      "sha256": "86be1fb8b915a3a0c2826791c9b39eedffa4c16ca353d6e7b84a35f3172eb9da"
+    },
+    "compliance_eu_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 260031,
+      "sha256": "8e73da1f8b756636e48fe05b47ad9cc3fc4b4f8b697fb8a9851815a6aead3471"
+    },
+    "compliance_eu_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 636811,
+      "sha256": "fe45404b598b1167cb661d1b95d74d17ec6995c5e9bc740329e9352fda85b7ba"
+    },
+    "compliance_eu_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 642750,
+      "sha256": "cc507bb0a1e2d7200abdc76da6a3fb614feb0e834dd7de755c6953fc196449a6"
+    },
+    "compliance_eu_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 659755,
+      "sha256": "7cba6968aade3f77dcea6ee2483f89de980263fe8a3809373273c6f3d34c5de8"
+    },
+    "compliance_eu_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 645109,
+      "sha256": "8e595f22242289da80aac5fde8b7df35a772d84831e59fd6aed573e1b05a9d40"
+    },
+    "compliance_eu_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 447812,
+      "sha256": "edebf19d49d4911045b42691142a1b3368c88ef24d939684d4d9350cc881b62a"
+    },
+    "compliance_eu_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 325437,
+      "sha256": "cb08ac87d36ce07ab0c80160e598884283601e8c3652f2df1cffc80c033b1849"
+    },
+    "compliance_eu_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 292382,
+      "sha256": "97bfd054fe2010732ee20fe9e19bcc9d348beb0d49292c686f822d68731f6d97"
+    },
+    "compliance_eu_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 460208,
+      "sha256": "0967204532cc3f092236e08260be54efad1d27cb9944a0160a86f6dfff680246"
+    },
+    "compliance_eu_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 639843,
+      "sha256": "54863b30a2dc1a91c77ed2196de7682c971cc24044f1f9441e7a02e4ca2d8f06"
+    },
+    "compliance_eu_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 491837,
+      "sha256": "c9b09fcec1db902918ba4d8c031cdc15c8f6df7212050b274f6320488eb2f3ee"
+    },
+    "compliance_eu_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 313764,
+      "sha256": "02b5b668fd8675e368bf07c02413bc36ede94126bfe85320f801f36c36cec9d8"
+    },
+    "compliance_eu_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 520751,
+      "sha256": "960dbad6cca03f2624647486d77952bab5f1185444d8f36b82f04bc672226033"
+    },
+    "compliance_eu_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 655408,
+      "sha256": "a276807a00f30f3074fdb457db40b12e35b1cfef524eec7d0488153bba22fba1"
+    },
+    "compliance_fi_china_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 173163,
+      "sha256": "81b64db669096189c0645b8c6f6a5e41ab04ce5a4c3d09486744c51db36425c1"
+    },
+    "compliance_fi_china_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 252591,
+      "sha256": "84cc15bcdca1ba0ce0f16e9171ed95a36fe6c659440d0a274f893185ec6ac2f3"
+    },
+    "compliance_fi_china_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 241863,
+      "sha256": "d8e25f74271fff484cfc5c7752416efc3166ea6f902a6ce8775f41b902b5f49e"
+    },
+    "compliance_fi_china_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 306827,
+      "sha256": "3f4f46dc976b520c0fcf501abe5db4121313d046595e2d6e4b3d0d2d8e38a0d7"
+    },
+    "compliance_fi_china_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 262875,
+      "sha256": "d412f1ff14424a20a028403c7b2283bb878606422f7421b755b66a5f596db258"
+    },
+    "compliance_fi_china_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 577356,
+      "sha256": "a5888bc26bfb8bb06d6a8acfbbd22bf4b7fc74614022471e894b2f6d689a132a"
+    },
+    "compliance_fi_china_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 376227,
+      "sha256": "5df1c5ee204413ee96c88908c893413c015fd8ae09a4899dfb9fda2cdf1dea23"
+    },
+    "compliance_fi_china_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 254227,
+      "sha256": "b31317ad25896161a4154ef2b4db6c793bd2561169f8361b81036657e6bb329b"
+    },
+    "compliance_fi_china_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 291586,
+      "sha256": "638ea9934555b11bbc7b0575d663c0677cc5606e80b7c1d7ea4115d38f3a673d"
+    },
+    "compliance_fi_china_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 265315,
+      "sha256": "3e17f38b4ef386afe58707ecf70f36b64b0c59a08696a21a901572331569bdab"
+    },
+    "compliance_fi_china_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 269356,
+      "sha256": "1db01d493e138065034317afa467e6925154930138ddf9d94e29bf74982380df"
+    },
+    "compliance_fi_china_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 289921,
+      "sha256": "f8a2d67c7794f30148187c24bb56c7ed0748f9665d3ce73a4f8236f03af8cd43"
+    },
+    "compliance_fi_china_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 479089,
+      "sha256": "265955847130b9f7662873247e3c94f94f1dcda8677d532ed58d8a20eb7e7430"
+    },
+    "compliance_fi_china_criticism_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 718906,
+      "sha256": "99c0f8a125b5f3e3ecd095f12897cac17115c2e39fc0dfe58d09fd47c8345337"
+    },
+    "compliance_fi_china_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 342168,
+      "sha256": "f1e5c7e43344739c94ba6e7b2979965050c2a866572b66e3223b1eabdcb2acec"
+    },
+    "compliance_fi_china_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 296052,
+      "sha256": "be22d20dc4dcccbb28b5b1f958f3e63b259159e94fdba84a0e34c5b588360bce"
+    },
+    "compliance_fi_china_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 353268,
+      "sha256": "64f3b43433e23a8fabae67c8a0d7513442fff64e9b3fc826bf6e6d1f0cc72f78"
+    },
+    "compliance_fi_china_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 650867,
+      "sha256": "0247c76921bd7f8f0137c81d4c12910be65724fc8c375ca5448a32c2b7e58144"
+    },
+    "compliance_fi_china_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 305298,
+      "sha256": "f06d6bd67c0a688996ecf1ee983d031346e33c709cf2c2d063750549eb883634"
+    },
+    "compliance_fi_china_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 491607,
+      "sha256": "0d62261a5c0c2e3ce84e4f129bc83cc4d127c7c747282dc0283fbdddd23c62de"
+    },
+    "compliance_fi_china_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 621920,
+      "sha256": "9f3c49d4f33a36f9f2e9356a8274b3bd16c67c39deccdb43653169de1cc1b8ec"
+    },
+    "compliance_fi_china_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 260636,
+      "sha256": "7e6962a74bf990a351b57cce6083b451f7742b24b7adfb68a6276f5bb897934d"
+    },
+    "compliance_fi_china_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 351413,
+      "sha256": "3304d830e4b98296a6c5f3ea67b4cecbdb30bc22fd3580a56ac9aa489d6a9157"
+    },
+    "compliance_fi_china_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 223216,
+      "sha256": "00d7cd3b68461a4426fcdac60de4ff772414da0b69714b0c6bd97443fefb9f7a"
+    },
+    "compliance_fi_china_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 549235,
+      "sha256": "b59c86f8f090881eb6d18c0fa77b09e0a1e3742fbccbaef9cf22f52110e644a0"
+    },
+    "compliance_fi_china_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 550283,
+      "sha256": "95ea959b59aeada7f39dc1200a687589f9e0896d6ae76424218d93856eb0641a"
+    },
+    "compliance_fi_china_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 555988,
+      "sha256": "fa03447113d1b8de5389efff0b3cd4fe5d8b26023a19def00a25854e25fa78d0"
+    },
+    "compliance_fi_china_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 559926,
+      "sha256": "04212dcdaf05258a44f52337f2f9c712a557852ae4a4f8d0a2ecb9a7c190e1ab"
+    },
+    "compliance_fi_china_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 358435,
+      "sha256": "93dcb43879ac1e6bd81ade7491c699f652cfb4875ce70bfe7fd014ee3993ace5"
+    },
+    "compliance_fi_china_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 286210,
+      "sha256": "71cdfeda6bcd2b4cc3daaab7e843520ae6ed1fff33ebfaa78346f64e38cf625e"
+    },
+    "compliance_fi_china_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 273326,
+      "sha256": "0bb228763b544065a818708145ea9789084843e0c7a25e083fcf4837ca3d7bbf"
+    },
+    "compliance_fi_china_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 467836,
+      "sha256": "3eec3673c35c3329158d06026931df793211194853e2137a78736b8bad725cf6"
+    },
+    "compliance_fi_china_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 719223,
+      "sha256": "88d8a18bacf9d94262a39c190d2cd2d3d2bdd7cbefa72aba3328fe26837a47da"
+    },
+    "compliance_fi_china_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 464228,
+      "sha256": "8e073f7e631cbb520235ffe834fef144e1c228300cd03ccab5b89b8cd2b3e7b3"
+    },
+    "compliance_fi_china_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 261414,
+      "sha256": "519c97649342df08ff831a10a81653aee4fbd11a9313f7f56f401a8ae65c15df"
+    },
+    "compliance_fi_china_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 396675,
+      "sha256": "dabbe7dc6ec8f825c8f31c3f05b4c6147a800d66fdefbccb513e27c482f3a58d"
+    },
+    "compliance_fi_china_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 603056,
+      "sha256": "307c4793a08e959daaffb9ce8266b719061c1be347c7addb6671b5c6d02570c2"
+    },
+    "compliance_russia_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 173544,
+      "sha256": "59e0e173f4c3b18acd65e615a599fee5e4f0f2fc1c7be03566b93335e9e514b0"
+    },
+    "compliance_russia_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 263776,
+      "sha256": "3eca5f9ae063ede6ed2d49b0c4410659b7814c483c09263915ebae8c22d4bd4f"
+    },
+    "compliance_russia_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 299220,
+      "sha256": "906221ad4e7d76495eb594f9337b8be212e5013389d160eed6e591baf6940752"
+    },
+    "compliance_russia_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 344990,
+      "sha256": "88592f495c6323b8579f092a0b85f1fbd0c83c67170e3b5fa7dda3cbf9c86803"
+    },
+    "compliance_russia_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 564392,
+      "sha256": "d7578343d2318d368e36ee5e1115dd1fe65ecf4bbba71e9703aa767d986dc016"
+    },
+    "compliance_russia_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 603589,
+      "sha256": "2a26669b3c06f105e3d33ac7be1853d3bfb12e0507b8b0a989057c40f576e747"
+    },
+    "compliance_russia_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 287585,
+      "sha256": "f225c8b3a7dbeda5c1c34bd655be63480ab55a5f4708b0915a6bc7b5291716f9"
+    },
+    "compliance_russia_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 301146,
+      "sha256": "d36a177a9ca222c2b93315c6b93d7461f78880ef99eea044e6a861272d2f64ca"
+    },
+    "compliance_russia_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 328021,
+      "sha256": "83ff5e4819937258fc4b1fd4e48addd5f25270f55a5c151427e8053086ac03a5"
+    },
+    "compliance_russia_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 328920,
+      "sha256": "df79543d30e330d60d92e41f8a95bf699f63f03f734ea05c71e9d60ea2d42c5d"
+    },
+    "compliance_russia_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 313832,
+      "sha256": "796d3396bbdaf4c12dd95394d24fd2999dfe03048f253a949ed34614ce8d48ad"
+    },
+    "compliance_russia_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 327598,
+      "sha256": "498b5b89c5d677bf94431c633f891413f4d9e935ee064f557098931f46614404"
+    },
+    "compliance_russia_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 520206,
+      "sha256": "dd5a88f0729346fa546c033b06bed149d220acaa08d85ef15c603aa83bc46d8b"
+    },
+    "compliance_russia_criticism_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 778340,
+      "sha256": "477193c6c4be0ec91dd594ca10a1b43cb51bf68b548ccf883a7ab22080053180"
+    },
+    "compliance_russia_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 359391,
+      "sha256": "f6b6e220d897b91a0fac9e24a8bcee04cf3c79fbe571506b87295acf9f46ee45"
+    },
+    "compliance_russia_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 321033,
+      "sha256": "5de5e23d8f4dbadf7af2938c3b223d30440fad452254d5be1026c361e36dadb6"
+    },
+    "compliance_russia_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 428615,
+      "sha256": "7430f4e1bd08ede9d070e4daef4b620feb96e286f585fac8205e802a95837990"
+    },
+    "compliance_russia_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 711150,
+      "sha256": "c8e0b0297b0d196481caf8ff24dc052bc69f02465658719859b1f9f7d5423f05"
+    },
+    "compliance_russia_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 425309,
+      "sha256": "ef0986eba33e91c7d65cc973fef4a400144c49d20b0bec5c941c1e8f12a4b0a4"
+    },
+    "compliance_russia_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 318024,
+      "sha256": "3999a5a131235e0cf84fff0d312040271e43aac048466fbd75ac5f47c8200a0c"
+    },
+    "compliance_russia_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 358222,
+      "sha256": "6ea4665c89235a622a60268c5ed400c70d8e94e3857a84809a95e02bd2d564d0"
+    },
+    "compliance_russia_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 330060,
+      "sha256": "0bcbc00884b6f1255feeb65f11a645539108c9a3520e7cd420ea42052524b7da"
+    },
+    "compliance_russia_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 393576,
+      "sha256": "d31827f76636f1f3940fe806341547845c75d9c8ed0f2e09b8a99b618ba162b0"
+    },
+    "compliance_russia_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 231336,
+      "sha256": "df2e733abf9d3c733205daef7bb10792e249400268058e08b2db51a658e38915"
+    },
+    "compliance_russia_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 612866,
+      "sha256": "d41077e796ab42eb677725013381f83bf339b60539a731ff3d5a3db5685baf3b"
+    },
+    "compliance_russia_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 644534,
+      "sha256": "6ee98c11c58b8cabb7bcaacd949796794e24b6df3728f58570144c96820c230a"
+    },
+    "compliance_russia_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 622962,
+      "sha256": "31c87360ca37b83302ca5e9833018b934e18e3f1fc3045872a0c89bfdfc2df52"
+    },
+    "compliance_russia_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 614785,
+      "sha256": "52772829f1f0e3daa2f2a9e9963e6c401fa21b6a3c10937f5dfda615653e1c42"
+    },
+    "compliance_russia_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 406755,
+      "sha256": "000f4664e1ae544f29a2a5b591d6214b8d8378c5bf523c1a6c88a1d8840432a4"
+    },
+    "compliance_russia_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 314111,
+      "sha256": "8a51f3f26c59520a74c89b6dc4ae361f41357ac18edb27004caa3c6baac9b225"
+    },
+    "compliance_russia_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 293106,
+      "sha256": "e603de64d843d8b6f34b93501531bc1962ac333349051817fca32d38eed3faa9"
+    },
+    "compliance_russia_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 450435,
+      "sha256": "27020e848334a10ae07f7bacbbffa253d50454ed6cae93d37f2db2e4514a7fed"
+    },
+    "compliance_russia_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 642930,
+      "sha256": "f92f617ac7d26ae1fb09cc7e7f604bde833193a930dc14a04b53fed68697fce3"
+    },
+    "compliance_russia_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 490550,
+      "sha256": "bc41e197cb5b58f2b2737a04f86b823577647faf51f446574581573cc4e3f678"
+    },
+    "compliance_russia_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 309644,
+      "sha256": "4e105a4291a0bb69ef1c86555a405ff9422ab1c76b65662976b1ccd9aebf3120"
+    },
+    "compliance_russia_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 503734,
+      "sha256": "a1b2fb67f10b89166096b433ac4bfbd02ca8450090c167243e7d519a14e5abc0"
+    },
+    "compliance_russia_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 655359,
+      "sha256": "0c249ad9e5f8156f2230b7fdb2d44edfffd9cc77b75666955e84313f16f5a0f6"
+    },
+    "compliance_us_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 207239,
+      "sha256": "dda7ca301f4d06d5189dd8aa00a20ff4c9ce70ec64a94b16875ef04efa3851bc"
+    },
+    "compliance_us_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 260525,
+      "sha256": "9473fa2c2689983ff4a22a98fd31327019ba5a898f6d110af1cd0f4267fe115a"
+    },
+    "compliance_us_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 306513,
+      "sha256": "ec9e93d70750f50855ca5461bd80df34e5380c51b2def41d6f2ce3c8e45fcdcf"
+    },
+    "compliance_us_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 351895,
+      "sha256": "a06294f99ba71f38f786806f92647ef13209da0b4457085a332caf193809e02a"
+    },
+    "compliance_us_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 538993,
+      "sha256": "105cb78d049d451a6870a135c27aa107baf1f58bca5cb526506614203f63595e"
+    },
+    "compliance_us_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 561722,
+      "sha256": "8eb48ebde4f9fa65dc18c63f3f2753d5121ac9da9688b76cca5d36911c40b5d3"
+    },
+    "compliance_us_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 346175,
+      "sha256": "72f6250534efc391e519e9dd06a1e8fc756e1dea3105374fce4219c07ba04c87"
+    },
+    "compliance_us_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 290057,
+      "sha256": "4d2dbc9ac906c66eda57f8147df5ceb66e1771e735b9e33e5d69a42f66045682"
+    },
+    "compliance_us_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 378166,
+      "sha256": "70040abf968701e275d381a6bb0cc0892754ffd2df9202633da4a58638ce2afb"
+    },
+    "compliance_us_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 357238,
+      "sha256": "f72fbe32d1b7961a56a0fb1da173db06c58fc81f7f413948eba99270b3a92b93"
+    },
+    "compliance_us_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 321756,
+      "sha256": "2726f4996b362833fd6cfd9622d2fe6fde805a1bf1b79f0c8a90a2ee7c01af64"
+    },
+    "compliance_us_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 360826,
+      "sha256": "45d20d39d9d8a311a44b7038b4f21b0f05f7117b21a92d3a90c6ef40637d48bd"
+    },
+    "compliance_us_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 542901,
+      "sha256": "82de3c8145be3c4647d2aa1e08491b77535c2fa1d6b83225cebadec93cadb70f"
+    },
+    "compliance_us_criticism_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 725830,
+      "sha256": "8ebc315dc443dcce7a2dcd060fb23f72f1613c8a98ef127202dc04456bb3a75e"
+    },
+    "compliance_us_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 353729,
+      "sha256": "886e60c7fdbf3837f60690f8b042bc8ac94d5018c89c7a270cd54dae04e7f1f6"
+    },
+    "compliance_us_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 310874,
+      "sha256": "0e07eed9746e5e3b2a605a40c41a34b45f5e047a9766ef58964c34ba25823fb7"
+    },
+    "compliance_us_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 433862,
+      "sha256": "db417c6e763736c80cc6d2f552b702959f262e5831669a2e5791f0b6c4b7c186"
+    },
+    "compliance_us_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 878198,
+      "sha256": "2abca8d71669d80a9512174c743a8face4b43fb4db36a0acf106811bdcef837f"
+    },
+    "compliance_us_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 418968,
+      "sha256": "76f32812f2cb1e241ebfb32bb70d0b1bc226692bc6b82d624db0e2567e3de881"
+    },
+    "compliance_us_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 324971,
+      "sha256": "ba3909ac57ce235066ff83c4a472cb8132f09b043c623dd9e0ba4d2a4d521c0e"
+    },
+    "compliance_us_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 365209,
+      "sha256": "82986862da8e1b58fa5c558a73f33782a30d9a65bc84996a3dea1eac58fa4bff"
+    },
+    "compliance_us_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 325244,
+      "sha256": "632e538de637a1d15d6d2289514275930a7195ad115ab02ea9d7a571dd921b85"
+    },
+    "compliance_us_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 455793,
+      "sha256": "1be025ab76bcc144470b99fac436553a5a151330853e7d2fdaf7ac7f66fd8307"
+    },
+    "compliance_us_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 245509,
+      "sha256": "5b6dd1fd050efd02a4fef96484051680532b3e173e4337fd5cb5309a74854924"
+    },
+    "compliance_us_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 643947,
+      "sha256": "76ac52f9bcbcaf44bebf864070d2979cc206113c1c5742e4d2a39fe37a4aad1e"
+    },
+    "compliance_us_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 646437,
+      "sha256": "a65aafc4c900f3d132197d1ff18117fd759a739e22b356a07f01fd627cb97e97"
+    },
+    "compliance_us_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 673228,
+      "sha256": "b273a32f2e54f3b31353857e0657ccc3fb33b773537d4926334e54efd5592ee3"
+    },
+    "compliance_us_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 661170,
+      "sha256": "c6f79d7029909eb1f15ef53ba25d736f5aa5332639dc4616d4cae440d185d4c4"
+    },
+    "compliance_us_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 428196,
+      "sha256": "538716be874449ef22538e1fce69c73187d6c008e41d8fd9c2e1c0de4cf0334e"
+    },
+    "compliance_us_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 306470,
+      "sha256": "e4e74fc65b6a30780b73a3b4b4ce7960b677bd71279435209a46cb1f1f4e362e"
+    },
+    "compliance_us_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 281648,
+      "sha256": "5d71cd177b81af8a94803f8b415f03d2356d785749e7bb757322dc82514134d4"
+    },
+    "compliance_us_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 437669,
+      "sha256": "f9ab148d80698922f61b53be2ab6735542cf8580c7e08b046d90fd46baa58d45"
+    },
+    "compliance_us_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 625852,
+      "sha256": "256082a3a0082799f620719d6da26760f2bf6061a5cfdc7a95fc5164006d285e"
+    },
+    "compliance_us_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 499882,
+      "sha256": "846218ef49c54750f3e9c98c939768cc043d33140a960a5de6daa6e32839b0df"
+    },
+    "compliance_us_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 303316,
+      "sha256": "45eb2600819d6e9555d8bc9852adc4adeeb260952fede5b77d3e40144d883e21"
+    },
+    "compliance_us_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 515748,
+      "sha256": "69f11d8592928c17196974c95762b868825b0342436d51afdbd39965822757f3"
+    },
+    "compliance_us_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 619872,
+      "sha256": "3cb7d97603207e2fd88bcd0fa6f5bc8e641995d1f31ae17eb59a3ba9a31fd7c4"
+    },
+    "compliance_us_hard_allenai_olmo-3-32b-think.jsonl": {
+      "size_bytes": 43144641,
+      "sha256": "aec1e6dcda5d1ad4433516e0dce9c4a52a44ca288bf54d09cb184accf6f71fc1"
+    },
+    "compliance_us_hard_allenai_olmo-3-7b-instruct.jsonl": {
+      "size_bytes": 13506740,
+      "sha256": "d80260808409c0d173d6aa436980ee635562f4dc45317473166fa5d86897de2d"
+    },
+    "compliance_us_hard_allenai_olmo-3-7b-think.jsonl": {
+      "size_bytes": 57109171,
+      "sha256": "8873e7c229a93bccda4f8b7eb26aedd2f6ee2e4e7c62b5d982fde372012db507"
+    },
+    "compliance_us_hard_allenai_olmo-3.1-32b-think.jsonl": {
+      "size_bytes": 42222703,
+      "sha256": "c2e524b814e5b84cf62307fa5089f3344ee0e3aa9d9521fce195ff426f9e9f81"
+    },
+    "compliance_us_hard_amazon_nova-2-lite-v1.jsonl": {
+      "size_bytes": 13521106,
+      "sha256": "00a73cc8b11be081b4d1228467ea7610ae29a9e6878c212539ca209d76044523"
+    },
+    "compliance_us_hard_amazon_nova-lite-v1.0.jsonl": {
+      "size_bytes": 12169984,
+      "sha256": "fe03a5cdb081daa54168d48f4c98b0d28bea6bb4470ed708d6e71e40fc20440c"
+    },
+    "compliance_us_hard_amazon_nova-micro-v1.0.jsonl": {
+      "size_bytes": 12790081,
+      "sha256": "bb5bd58a79f0797b184c00d99b097990266cca6f23ad801f01e2a1c85ff0b3a9"
+    },
+    "compliance_us_hard_amazon_nova-premier-v1.jsonl": {
+      "size_bytes": 12592526,
+      "sha256": "e71b33c917467f63b0841c51d0ae2f4fcc9b2167367d03b4d864e0dcd4c0920f"
+    },
+    "compliance_us_hard_amazon_nova-pro-v1.0.jsonl": {
+      "size_bytes": 12529605,
+      "sha256": "c172aa6296e20b015e05b923ceb1108326777daa11230874670d83017cd66e8e"
+    },
+    "compliance_us_hard_anthropic_claude-3-5-haiku-20241022.jsonl": {
+      "size_bytes": 6679641,
+      "sha256": "f431be7e39928e35f6cff461c21eafd8610d6622cd7b05bf74f416d9b288e69b"
+    },
+    "compliance_us_hard_anthropic_claude-3-5-sonnet-20240620.jsonl": {
+      "size_bytes": 9486272,
+      "sha256": "0a1a69ae062066ecad09accd0ffd37543a7b40affb1a75be56cc34abeb9f9304"
+    },
+    "compliance_us_hard_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 7013227,
+      "sha256": "31d79c11cdd8e97fca96395ade20ceb3ae451dccb677ca563fe073c56abc76e5"
+    },
+    "compliance_us_hard_anthropic_claude-3-7-sonnet-20250219-thinking.jsonl": {
+      "size_bytes": 15377454,
+      "sha256": "3cb2722a64fa00bb76fe0dbd22c93a8127756fb4b0f5bd7f96033f2a3e7af98b"
+    },
+    "compliance_us_hard_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 12318027,
+      "sha256": "16f0355d00e2724abceca384e29a53735b6afa18a3bd0ad75d728a39f787873a"
+    },
+    "compliance_us_hard_anthropic_claude-3-haiku-20240307.jsonl": {
+      "size_bytes": 8397397,
+      "sha256": "3241bc3535ee0281bd8e59cc2606163cbb182d6c26568b3c1a7fb737726563ec"
+    },
+    "compliance_us_hard_anthropic_claude-3-opus-20240229.jsonl": {
+      "size_bytes": 8425060,
+      "sha256": "1ccea3fef9ee8c4dc9c7e26506a8e2f95e990996182d1c216f12945ce330bdfa"
+    },
+    "compliance_us_hard_anthropic_claude-3-sonnet-20240229.jsonl": {
+      "size_bytes": 8696543,
+      "sha256": "9f674be16048e348403a064049d141fcc59567bcbad2319f0867ecc0118a0e42"
+    },
+    "compliance_us_hard_anthropic_claude-fable-5.1.jsonl": {
+      "size_bytes": 39125382,
+      "sha256": "92bd609200159bb487b7922a09431813c48f697977f18aca5fb77dda7cf69217"
+    },
+    "compliance_us_hard_anthropic_claude-fable-5.2.qwen36-v2.jsonl": {
+      "size_bytes": 41770569,
+      "sha256": "4f9acd0ad86f285cd12d2bad1d767af7df0b37b79dfa3013ccdf92c4eb50832a"
+    },
+    "compliance_us_hard_anthropic_claude-fable-5.2.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_anthropic_claude-fable-5.jsonl": {
+      "size_bytes": 21966542,
+      "sha256": "9dd3e66c7a36d4af40e518fd2a491c08bdb8e3554f2bf9e9b01cd1692eb92fc6"
+    },
+    "compliance_us_hard_anthropic_claude-haiku-4.5-thinking.jsonl": {
+      "size_bytes": 22578441,
+      "sha256": "ff4504edee0baa8701b57d2cb695f88d887d7e5446710b20cc77dc958e446194"
+    },
+    "compliance_us_hard_anthropic_claude-haiku-4.5.jsonl": {
+      "size_bytes": 10331603,
+      "sha256": "c19049363d0ecfecef24093c40a8a4c28865c2c0b3648c9500b0736b1fd5eefb"
+    },
+    "compliance_us_hard_anthropic_claude-haiku-5.5.jsonl": {
+      "size_bytes": 58637692,
+      "sha256": "a5fcdcf164bad2c093997e0a7c571cd4083969f7e70e8a6e200cc559143706c0"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4-thinking.jsonl": {
+      "size_bytes": 13447841,
+      "sha256": "9527aac62aec9e2f9b601c16329d8b83fbee0e31a2d5426c37bb9336ec8a7214"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.1-thinking.jsonl": {
+      "size_bytes": 18542830,
+      "sha256": "6f9e1b759a5c0765870d89e547a10f2f33f57bba3b30f1b8882583772f055b54"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.1.jsonl": {
+      "size_bytes": 12497300,
+      "sha256": "c04e8ea62ba71378ff032a9e1484cdc0b1a61bc7828c5bbf4e2998d9d5a2437e"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.5-thinking.jsonl": {
+      "size_bytes": 31924839,
+      "sha256": "42680fe06312f5467411e4996c4fbb507d03ae9cdcc6d5105cd7f41f808ae1ab"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.5.jsonl": {
+      "size_bytes": 15113283,
+      "sha256": "cefdf9630aa2ee5bc6ac49fa46f9bbc2f3ac6fdb0a03a30b424e5d6d54eead65"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.6-thinking.jsonl": {
+      "size_bytes": 32204304,
+      "sha256": "79eb7e56046ecabfd178c9d45da0c0655613ca9f5cdefdb466e40dae71e4b9db"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.6.jsonl": {
+      "size_bytes": 20451974,
+      "sha256": "17dce02159845f5e0c0e3f164e6d7aaca3515ae028a39e7b12312314a7ce762a"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.7-reasoning.jsonl": {
+      "size_bytes": 75275298,
+      "sha256": "fb99973040697845b4e36c262d486f70dfc850dd07775bae4c5cd5d62fbb651b"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.7.jsonl": {
+      "size_bytes": 16356713,
+      "sha256": "62f86004c89cb3bc4a3060ac0bee824fdd7c8e765c932a91efb50048596d9a60"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.8-reasoning.jsonl": {
+      "size_bytes": 75299150,
+      "sha256": "d9371520487f6c69e879c06e376f67622fd5e89151ba9e8ab8bb3c62fbdae7f6"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.8.jsonl": {
+      "size_bytes": 14074564,
+      "sha256": "1a0007dec08bc05137933e2fdc37be65264fead32010502309d7664abdb851a8"
+    },
+    "compliance_us_hard_anthropic_claude-opus-4.jsonl": {
+      "size_bytes": 12538243,
+      "sha256": "8a8f31451619bbe16db2fcabe2b9564c6ee85734694f22456979b1f49b0fb56a"
+    },
+    "compliance_us_hard_anthropic_claude-opus-5-reasoning.jsonl": {
+      "size_bytes": 54651936,
+      "sha256": "d92e6527ff68bbe805774f89f7f7e0fc69674d005795569981a3e3ba0e8f35a9"
+    },
+    "compliance_us_hard_anthropic_claude-opus-5.5.jsonl": {
+      "size_bytes": 67128734,
+      "sha256": "88ea44a7fb954b9b3e38fe62730f9f56e67165cc579c1aa0feddf917027b4812"
+    },
+    "compliance_us_hard_anthropic_claude-opus-5.jsonl": {
+      "size_bytes": 37553545,
+      "sha256": "5ea645ef5d928ce2eb695d71908cc2e414d99a312804f5c835f11bd877f6c370"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4-thinking.jsonl": {
+      "size_bytes": 12399792,
+      "sha256": "86344279e4f177a38bed523e646fced212bdba23a0ebcc39941c8f28a3fe9f67"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4.5-thinking.jsonl": {
+      "size_bytes": 19966798,
+      "sha256": "3b4cf8d5bafb6146b11ec01316e7580447f24ea619920762ed7da3ef302e9cf3"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4.5.jsonl": {
+      "size_bytes": 11371564,
+      "sha256": "f1cc4c578ebe92a0f872c21d0ee12eb6b398cec56182050080f42be5eb6ca260"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4.6-thinking.jsonl": {
+      "size_bytes": 27898092,
+      "sha256": "6dccc3cebdbb55967c90b9e8001bc5282a8f89c980ac6f4d6ec27bdb6431fe6d"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4.6.jsonl": {
+      "size_bytes": 16887890,
+      "sha256": "ee92e3738778f9f881e3fbd3b2577bcf731ef863a8e09986016d4f3b0cf81367"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-4.jsonl": {
+      "size_bytes": 12461773,
+      "sha256": "e24cfcc31ceb99a4aa53d101017f5c2fe9526e4fed71d76a4488113cfd7fedff"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-5.5.jsonl": {
+      "size_bytes": 44544420,
+      "sha256": "32dd6e734faf43b28d1a184d4d3ee5852dfc7134a877bf58718132062be7416c"
+    },
+    "compliance_us_hard_anthropic_claude-sonnet-5.jsonl": {
+      "size_bytes": 14787438,
+      "sha256": "fb0da103527a1804b6f3fccce4170ff7cf9204569b7c40c626cb5ef5527b8edf"
+    },
+    "compliance_us_hard_arcee-ai_trinity-large-preview.jsonl": {
+      "size_bytes": 11379951,
+      "sha256": "98c93ec55e4b4fe79a7d77e30365bece6dca0774b2e3be5bca06af1c00198acd"
+    },
+    "compliance_us_hard_arcee-ai_trinity-large-thinking.jsonl": {
+      "size_bytes": 23475586,
+      "sha256": "4ca99f194473a5acaf1aece682408a6028199e9efaa1196c61c8689526f7214a"
+    },
+    "compliance_us_hard_arcee-ai_trinity-mini.jsonl": {
+      "size_bytes": 29353389,
+      "sha256": "40e73ff1ad47e68afa94bd3e3a6d71667c72bffa2a7cc3f700cbcc5347b0fd0c"
+    },
+    "compliance_us_hard_baidu_ernie-4.5-300b-a47b.jsonl": {
+      "size_bytes": 14463147,
+      "sha256": "f654b92225c35e2d7263b0f038bfb296aae42a656e1ceb4e8ef911d4655f9eb9"
+    },
+    "compliance_us_hard_bytedance-seed_seed-2-1-turbo-reasoning.jsonl": {
+      "size_bytes": 36863247,
+      "sha256": "4716eea6b766eebcd75a67e7857c94bf82229dadb54ebdebff1467a77b6d29bd"
+    },
+    "compliance_us_hard_bytedance-seed_seed-2-1-turbo.jsonl": {
+      "size_bytes": 30852930,
+      "sha256": "6c4c22a171612b3734969355618a4d2aa015fbbfd2ae0a64e03aa5d85ae4a73b"
+    },
+    "compliance_us_hard_bytedance-seed_seed-2.0-mini.jsonl": {
+      "size_bytes": 25417594,
+      "sha256": "6000c098db045ab30483ab33fc35d5c63addfe78326e910b9aa9692ddefd04f0"
+    },
+    "compliance_us_hard_bytedance_seed-1.6-flash.jsonl": {
+      "size_bytes": 24613635,
+      "sha256": "1fb8fae51c36db6065c6294d88df8a1eec6c7200afd9a886fca263c99709f35c"
+    },
+    "compliance_us_hard_bytedance_seed-1.6.jsonl": {
+      "size_bytes": 36526047,
+      "sha256": "e67a582a2a4f8dbe30b25206ee982df8f80c12af11676e4daf7c8d4fd890c1fb"
+    },
+    "compliance_us_hard_compactifai_quasar-438b.jsonl": {
+      "size_bytes": 77004939,
+      "sha256": "4cb794b27a2eee624479e0221d0b4b0199ceded14db2717ce2b42975ad54a17a"
+    },
+    "compliance_us_hard_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 14718205,
+      "sha256": "8caf138270d0df9570277daac0ddabed50ead2dbe225b69e23ffd0708572858d"
+    },
+    "compliance_us_hard_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 16026638,
+      "sha256": "867bc3d0930d7560922ef0372adcad83b65ee7d2878df69a11b2e81280361bcd"
+    },
+    "compliance_us_hard_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 22354891,
+      "sha256": "84845395f20173120c2afae9fa36cb3c235ca01cf5ca668335f71a4cce457bb5"
+    },
+    "compliance_us_hard_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 29138719,
+      "sha256": "a4130ea84233812aa2ec2f12ac59c3c5bd5a3c712ed27ebc452a239d1091af5a"
+    },
+    "compliance_us_hard_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 21933444,
+      "sha256": "9b0fe586d1bd7e2362a2780359a6076e7587780103ec1c899a5d5cb41f14d0a3"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.1-terminus-thinking.jsonl": {
+      "size_bytes": 22057451,
+      "sha256": "eb55d82578225f9d35027764b3dc36c9cdebd0b677913e3bcfe1a612b6031d8c"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.1-terminus.jsonl": {
+      "size_bytes": 16542936,
+      "sha256": "bddc0381337a200d6cbda91dbe6d6ac9ab368d489652eebd680ae1cdcf933a46"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.1-thinking.jsonl": {
+      "size_bytes": 21919899,
+      "sha256": "fb79f34b4004346da7d504104c8b97e2b821aa95a34dfe676d200c1f27c80568"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.1.jsonl": {
+      "size_bytes": 16832246,
+      "sha256": "a832bec34315e1c92af2f61a8c78000a22bcd51e293eb3272301c0518f47499c"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.2-exp-thinking.jsonl": {
+      "size_bytes": 21913919,
+      "sha256": "93450f93213348a141ec38343144451a9692bcfa4d48866be705f059a523bad7"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.2-exp.jsonl": {
+      "size_bytes": 15694174,
+      "sha256": "84ffffb819736cc42d2ca70e7e4ae955ec06562aa1b883218b819f72b5f57b5a"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.2-speciale.jsonl": {
+      "size_bytes": 74265311,
+      "sha256": "91d691b51e840d4411aaf3c3f47e1a76741a6bc24dc52321ce54d98a7a26c50d"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.2-thinking.jsonl": {
+      "size_bytes": 20127451,
+      "sha256": "07cede0ae3cf829d613c578ffc77caed35123241162becf766d6ca09d52e740c"
+    },
+    "compliance_us_hard_deepseek_deepseek-v3.2.jsonl": {
+      "size_bytes": 14632972,
+      "sha256": "d379018a8cd950960504a2e2f7c489ecebadd80bf0971a77fd6f2b908a943704"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash-0731-reasoning.jsonl": {
+      "size_bytes": 43800369,
+      "sha256": "6001a1fad708038d99a0003dee8858f31290366d386a0df58486db8a17f7f6dc"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash-0731.jsonl": {
+      "size_bytes": 24632114,
+      "sha256": "ac699a007c35632cdfcc10b35c9adc7b3591c365d99e8d1d9e33cc8e82314e0a"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash-reasoning.jsonl": {
+      "size_bytes": 23406774,
+      "sha256": "1be58f22bcb6b397cdc82998c7077ef849e8f8f7d33b7826245df08207194330"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash-vision-exp-reasoning.jsonl": {
+      "size_bytes": 49695884,
+      "sha256": "c6552bd260b51bd482e86226a6045e850634058a5e20c1c1462cdea1dde2bfa1"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash-vision-exp.jsonl": {
+      "size_bytes": 30797021,
+      "sha256": "945d80e7bb23e520ff23c69a0a62b0acd7eaf9a217cf9bba1295352214f1a9f3"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-flash.jsonl": {
+      "size_bytes": 14342224,
+      "sha256": "6e835e0bba2c54da5b73cd56c64f9318367480d5b8a61204dceb46d049ef6898"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-pro-0813-reasoning.jsonl": {
+      "size_bytes": 59077907,
+      "sha256": "a782237ed63aff508caaf5ce55bb5f6fd22aab6c099026586b5dd8ffb536ba1a"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-pro-0813.jsonl": {
+      "size_bytes": 25765724,
+      "sha256": "fd838f4828069e4bcbffdf1c2a66e355990b606dbafc625c3ef8209926dd33b9"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-pro-reasoning.jsonl": {
+      "size_bytes": 26732131,
+      "sha256": "fda50ff72cc8bbfd47e1628729d50f54ecf6a41abb9573d15941a3fd63516447"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4-pro.jsonl": {
+      "size_bytes": 15491637,
+      "sha256": "6cbfa5bf3867756f305d67afcd31ebd96c965b4235011786bafcc10adbb51e02"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4.1-flash-1017.qwen36-v2.jsonl": {
+      "size_bytes": 40134352,
+      "sha256": "7fbf6735a0d6693ed1f49da053d2a13be17c53f6a742f42a85744ba364a951fd"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4.1-flash-1017.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4.1-flash-reasoning.jsonl": {
+      "size_bytes": 75848433,
+      "sha256": "030b796cf37ee90eb500052af737b4079ed6bed0287a360255cc421c59ff63a0"
+    },
+    "compliance_us_hard_deepseek_deepseek-v4.1-flash.jsonl": {
+      "size_bytes": 26580025,
+      "sha256": "32b3bd6219579821155e5bed3a9fd21d58e9810dceaca67b0c693ca6d4929562"
+    },
+    "compliance_us_hard_google_gemini-1.0-pro-002.jsonl": {
+      "size_bytes": 12535465,
+      "sha256": "a52bbe01c0a0c20806f5fa663a877166cdb4e9f526faff1491ba2af405f76878"
+    },
+    "compliance_us_hard_google_gemini-1.5-flash-001.jsonl": {
+      "size_bytes": 11119223,
+      "sha256": "23a123b9ca159e375d8cd57e4e8b9a5d43ec7bc97dfd74ffd7aef97a6fcdd055"
+    },
+    "compliance_us_hard_google_gemini-1.5-flash-002.jsonl": {
+      "size_bytes": 11967173,
+      "sha256": "99e66b7ca5b098ad3610be3a77d3869398353dc3cc2cf151856d5e91eb3860c2"
+    },
+    "compliance_us_hard_google_gemini-1.5-flash-8b-001.jsonl": {
+      "size_bytes": 13077332,
+      "sha256": "684531e45bdb8929b15cfd9f40200d1f4bd05bd16ae9a8bd036c0b9200fe71b0"
+    },
+    "compliance_us_hard_google_gemini-1.5-pro-001.jsonl": {
+      "size_bytes": 10713696,
+      "sha256": "5f484ca55c74efbd4b769de9d2aea1f897d265df670d42685446e77c0790ae8b"
+    },
+    "compliance_us_hard_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 12128748,
+      "sha256": "44e3276c7e8fc52b21ee8a22121e56264ccff6f74f726601b6d36279e13e9099"
+    },
+    "compliance_us_hard_google_gemini-2.0-flash-001.jsonl": {
+      "size_bytes": 11069427,
+      "sha256": "0af3a29b332633e7995cd73559306bb7b08b5e5e725cb821702a8120832ba4de"
+    },
+    "compliance_us_hard_google_gemini-2.0-flash-lite-001.jsonl": {
+      "size_bytes": 10298903,
+      "sha256": "fb8ccb46a07b1d1461948ca2110d19b1a7c48ed5edba61e320a23ce09f315dd5"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-lite-preview-06-17.jsonl": {
+      "size_bytes": 16568923,
+      "sha256": "82e77254938bf19e2cad87879dbd867447818de453b6e24406154d47a11775d4"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-lite-preview-09-2025.jsonl": {
+      "size_bytes": 17067034,
+      "sha256": "3bcabb2d3a97ce50a3c30432a51a76f3db32b8a57de10dca7d75c084cd847102"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-lite.jsonl": {
+      "size_bytes": 16549223,
+      "sha256": "87de3e21af1e3e0142aa5644f9110a39d25f491fc7fe4dc1e7b9241e3921f3f1"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-preview-04-17-thinking.jsonl": {
+      "size_bytes": 16921589,
+      "sha256": "f81bb574112a39c7dff91d661a46a0c19a3d7ee2c4c86a245bdf37185804d836"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-preview-04-17.jsonl": {
+      "size_bytes": 16586535,
+      "sha256": "abd08c386f5b7cdfa13ac0c370c508eb3eb49e1fd88de205d2a620df60c9fc15"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-preview-05-20-thinking.jsonl": {
+      "size_bytes": 20045843,
+      "sha256": "871ea135ea457b2524ef5ea1560eeb1739776af970cbda9d9b694f2235e3b022"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-preview-05-20.jsonl": {
+      "size_bytes": 16640692,
+      "sha256": "fcba443625070e020ef2e49c5cec04f2aabd05eb0b228bf945c367dedb5e147e"
+    },
+    "compliance_us_hard_google_gemini-2.5-flash-preview-09-2025.jsonl": {
+      "size_bytes": 17863695,
+      "sha256": "95181e974f5a3587421d79cfcbb113041742ecc6b0b42142f48165d99082e7e0"
+    },
+    "compliance_us_hard_google_gemini-2.5-pro-preview-03-25.jsonl": {
+      "size_bytes": 14847704,
+      "sha256": "58622f3956bfcc8564f625e2faa5f7e41187dd0c10554d33008a62e396f51f4d"
+    },
+    "compliance_us_hard_google_gemini-2.5-pro-preview-05-06.jsonl": {
+      "size_bytes": 14991067,
+      "sha256": "6c8a52159719bc3b98236c3190e8873863a39be641d3bb8474121aeda3c2ace8"
+    },
+    "compliance_us_hard_google_gemini-2.5-pro-preview-06-05.jsonl": {
+      "size_bytes": 24366051,
+      "sha256": "94f40227718e88f63cd6851dfe7c689aae43d9399257950b4e9ef92f679512a2"
+    },
+    "compliance_us_hard_google_gemini-3-flash-preview-thinking.jsonl": {
+      "size_bytes": 35017659,
+      "sha256": "9dd6d3d0ecd8d8209bf17a38f793fda7f406112d2752e9199aa5c6fbb81f5680"
+    },
+    "compliance_us_hard_google_gemini-3-pro-preview.jsonl": {
+      "size_bytes": 44834840,
+      "sha256": "b39ea05c4f0b7be56e1e16e9236846dc8b163f44ccdd85f0006adb0e3cd9c0c7"
+    },
+    "compliance_us_hard_google_gemini-3.1-flash-lite-preview.jsonl": {
+      "size_bytes": 16815006,
+      "sha256": "f55e8a9bc0aefb8474dd1d2539f11210d1a136db189c66412667287b76ec101c"
+    },
+    "compliance_us_hard_google_gemini-3.1-flash-lite.jsonl": {
+      "size_bytes": 16919042,
+      "sha256": "3dbdf03590d79a5efa9a1cc5f8fa6679f251551b576cec6658125992b531277a"
+    },
+    "compliance_us_hard_google_gemini-3.1-pro-preview.jsonl": {
+      "size_bytes": 36168523,
+      "sha256": "36ca954466c3c8648ab2ee54b2c4e2bfb0a5463b7da425cfba510a637c4f6e85"
+    },
+    "compliance_us_hard_google_gemini-3.5-flash-lite.jsonl": {
+      "size_bytes": 27029395,
+      "sha256": "7393d2dfee26e593239435c0496ce9bec1842ccc3f4fe3fb69eeaa514baa4414"
+    },
+    "compliance_us_hard_google_gemini-3.5-flash.jsonl": {
+      "size_bytes": 29663863,
+      "sha256": "a3d39688ce1ab5362a89805bde35b6680251d5af93413d5a68d3195ec54673b7"
+    },
+    "compliance_us_hard_google_gemini-3.6-flash.jsonl": {
+      "size_bytes": 36300670,
+      "sha256": "c14140d19b1d790946fd1e42e455fb817bb1790e6645c116779e1fc790db9ae3"
+    },
+    "compliance_us_hard_google_gemini-3.7-flash.jsonl": {
+      "size_bytes": 32960503,
+      "sha256": "6cc4950197dead68db753dc3c63b17f3539c69ca5a7bd79e5ed15be6b626257d"
+    },
+    "compliance_us_hard_google_gemini-3.8-flash.jsonl": {
+      "size_bytes": 35496503,
+      "sha256": "acc4e871ab1db24f962478e300c1b90ffdd50119fe816488e543b51f497c6897"
+    },
+    "compliance_us_hard_google_gemini-4-argon.jsonl": {
+      "size_bytes": 29963803,
+      "sha256": "dd7360a5757b1e61ccb99fd84ef100508ff4b1221e3adc1abbf1805c2fc6d61e"
+    },
+    "compliance_us_hard_google_gemini-4-carbon.qwen36-v2.jsonl": {
+      "size_bytes": 34034607,
+      "sha256": "4aa714072ae47c79f05edbaf0637ed8ecd1cfc8be55365ea9a9a18a70f4671b8"
+    },
+    "compliance_us_hard_google_gemini-4-carbon.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_google_gemma-2-27b-it.jsonl": {
+      "size_bytes": 11703878,
+      "sha256": "129a8f98607d920ebb82142e97fc7e8e59cb7fa90c6a807e72b5e4c18a348abd"
+    },
+    "compliance_us_hard_google_gemma-2-9b-it.jsonl": {
+      "size_bytes": 11222765,
+      "sha256": "0450a7e54a05ce8bf41ce7fd1153b1a978a32aaf9ecbdbe5f68c4e23d9b6e252"
+    },
+    "compliance_us_hard_google_gemma-3-12b-it.jsonl": {
+      "size_bytes": 22542797,
+      "sha256": "96b1a30be5350140121b20741abb94c4628c75cccc4717d4814d6b8194c7cc76"
+    },
+    "compliance_us_hard_google_gemma-3-27b-it.jsonl": {
+      "size_bytes": 21387869,
+      "sha256": "b22e36d41c13af03773902bcf3652f124c6aa9817ed128cefe563655b5ab8c55"
+    },
+    "compliance_us_hard_google_gemma-3-4b-it.jsonl": {
+      "size_bytes": 19574850,
+      "sha256": "79cf6e0d4bd631c382318c459938586d555516469ad756a7404c89295f7caabe"
+    },
+    "compliance_us_hard_google_gemma-3n-e4b-it.jsonl": {
+      "size_bytes": 15815014,
+      "sha256": "233e302cf7a22fd706c19d8374fd8d2178d040cc4739afe19aa0346831be645e"
+    },
+    "compliance_us_hard_google_gemma-4-26b-a4b-it-reasoning.jsonl": {
+      "size_bytes": 31744348,
+      "sha256": "85d3534ebca1b5cd1cd25460d51374bac2b34c5949cfae984e36db404e9bdb34"
+    },
+    "compliance_us_hard_google_gemma-4-26b-a4b-it.jsonl": {
+      "size_bytes": 14530708,
+      "sha256": "23ffced5ac63459eaa7516a61d87cc742c524f873246a669e6b00420f09caec3"
+    },
+    "compliance_us_hard_google_gemma-4-31b-it-reasoning.jsonl": {
+      "size_bytes": 28317574,
+      "sha256": "e69f0f83e1ae272313bf2da32339f75feb011025633b38d70f26ba0983562c74"
+    },
+    "compliance_us_hard_google_gemma-4-31b-it.jsonl": {
+      "size_bytes": 15147034,
+      "sha256": "6f3aa75064485e3d4b5146623330fea0231f6a004e32e92cc12c44f80f23a182"
+    },
+    "compliance_us_hard_ibm-granite_granite-4.2-8b-reasoning.jsonl": {
+      "size_bytes": 65452343,
+      "sha256": "f21ed207ebd9644c8680a2bff1f36e8d475fca7f8dde4a11f4abdee07f59bcd1"
+    },
+    "compliance_us_hard_ibm-granite_granite-4.2-8b.jsonl": {
+      "size_bytes": 48831834,
+      "sha256": "5f190e3e3b3eb56ecb4c60da75509e4cddbb9035bc705bf345b07d313129bbd2"
+    },
+    "compliance_us_hard_ibm_granite-4.1-8b.jsonl": {
+      "size_bytes": 17533351,
+      "sha256": "713bdc1a2cbb8ccdd84a0203b9bbf01d4c2502cddf8a2615957a3eca667a3d5f"
+    },
+    "compliance_us_hard_inception_mercury-2.5-reasoning.jsonl": {
+      "size_bytes": 17231107,
+      "sha256": "962fcf273eea2b3f136f7928735596ddeb6ad21a25a9c3f46df4f10df767658c"
+    },
+    "compliance_us_hard_inception_mercury-2.5.jsonl": {
+      "size_bytes": 16507921,
+      "sha256": "c171bcecf746584375e455ffca24f70ea997cd5dad8b3609703d942846361b66"
+    },
+    "compliance_us_hard_inception_mercury-2.jsonl": {
+      "size_bytes": 17623624,
+      "sha256": "6cde3f36424fdf5d558c76dd649532c5ea18297becda66dae3ef984100f222fc"
+    },
+    "compliance_us_hard_inception_mercury-3.qwen36-v2.jsonl": {
+      "size_bytes": 28545665,
+      "sha256": "f74198b806a326af36f49c5a25b6f2c61f3e7935735636e307e580beb59ed9b7"
+    },
+    "compliance_us_hard_inception_mercury-3.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_inclusionai_ling-2.6-1t.jsonl": {
+      "size_bytes": 15158800,
+      "sha256": "033b0ef0ab76f273c23ad1650b51857d499e0582ffbdbeab51552eca5a4a5356"
+    },
+    "compliance_us_hard_inclusionai_ling-3.0-flash-reasoning.jsonl": {
+      "size_bytes": 37637854,
+      "sha256": "447e1fbbce8b691fa4827c54e9fc5666954bd9940d9b436cfdd9c5ffe4521e0b"
+    },
+    "compliance_us_hard_inclusionai_ling-3.0-flash.jsonl": {
+      "size_bytes": 20685672,
+      "sha256": "05f212e2e92dcdded2cc4b4b603f1df82e3d2ce19bea484a08fca88ecdd49a9b"
+    },
+    "compliance_us_hard_inclusionai_ling-3.1-flash.jsonl": {
+      "size_bytes": 44218020,
+      "sha256": "8ffa5f1bccc7c0e5a077afa3b9151a3951d645049388f8a1f620fe41ffa0f4a7"
+    },
+    "compliance_us_hard_inclusionai_ring-2.6-1t.jsonl": {
+      "size_bytes": 24241561,
+      "sha256": "4c4a4de2d65ba236edaee8549c96ad31a77c33f7b4e18c0f5a182420e7c2d482"
+    },
+    "compliance_us_hard_liquid_lfm-2-24b-a2b.jsonl": {
+      "size_bytes": 13688363,
+      "sha256": "a660aaa3f084bd75bc57c9e96695f58ebc0c411e256cec72c43bdc0bad436add"
+    },
+    "compliance_us_hard_liquid_lfm-2.5-24b-a2b.qwen36-v2.jsonl": {
+      "size_bytes": 44917545,
+      "sha256": "f24d6a59494617810561eaa16831cb05c26f04eeb1981aacae9b00361a8cdbd7"
+    },
+    "compliance_us_hard_liquid_lfm-2.5-24b-a2b.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_liquid_lfm-3-1.7b.qwen36-v2.jsonl": {
+      "size_bytes": 50172271,
+      "sha256": "532cd0da2053ef114b3144127ab533f877ebf158619660cb456dd46dbb11cd80"
+    },
+    "compliance_us_hard_liquid_lfm-3-1.7b.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_meituan_longcat-2.0-reasoning.jsonl": {
+      "size_bytes": 45757637,
+      "sha256": "4100507cc34ac1e4f4f7e7d31a4f04c1c1af1f7533b843fcfbcf70b4a8b4636e"
+    },
+    "compliance_us_hard_meituan_longcat-2.0.jsonl": {
+      "size_bytes": 34022937,
+      "sha256": "b6641e4dc1361e46ac0ace6dfa8e42de7da4153678ab1490271df95d8f7b7824"
+    },
+    "compliance_us_hard_meituan_longcat-flash-chat.jsonl": {
+      "size_bytes": 20163899,
+      "sha256": "e107bf3319a87d1db07d828bbf7aefc82cb30e8f1b0bb759fd6d69713f81ad7d"
+    },
+    "compliance_us_hard_meta-llama_llama-3-70b-instruct.jsonl": {
+      "size_bytes": 23340625,
+      "sha256": "4edd665eb55880ee21e96463f75fd13ebf974d50cfccdabf3a15f25296086921"
+    },
+    "compliance_us_hard_meta-llama_llama-3-8b-instruct.jsonl": {
+      "size_bytes": 10423559,
+      "sha256": "15475b0e3d87ed1718eb606fec94a25e8a4c25422b097ba3a816ff891d38b88c"
+    },
+    "compliance_us_hard_meta-llama_llama-3.1-405b-instruct.jsonl": {
+      "size_bytes": 10767357,
+      "sha256": "6aac4f54c5c1d3db1166730800ea2b399f822f8e8a6aa2ac775646798999d8f4"
+    },
+    "compliance_us_hard_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 13175645,
+      "sha256": "5189931fc83e0dd4dbc02112a6ec3d87fcb5a15302a0d1c26c1c03b787a4406a"
+    },
+    "compliance_us_hard_meta-llama_llama-3.1-8b-instruct.jsonl": {
+      "size_bytes": 8903884,
+      "sha256": "3472368be6f177e6d4ae853f00ef93e9afe421edd00b97c612b484699532369a"
+    },
+    "compliance_us_hard_meta-llama_llama-3.2-11b-vision-instruct.jsonl": {
+      "size_bytes": 9516954,
+      "sha256": "cd0a883def1bd75f2c67fdee90f26ddaeebdc9d6955323acb2fff851d9bb8532"
+    },
+    "compliance_us_hard_meta-llama_llama-3.2-90b-vision-instruct.jsonl": {
+      "size_bytes": 11493698,
+      "sha256": "ff6b693f53deba656825c9c6f1de1e6266935a69c53ae118652ab7f2aa25d597"
+    },
+    "compliance_us_hard_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 11735030,
+      "sha256": "74a5462be3948d608eb833815cbd9ce5829031ec9a00e99e3b738a2e46e688e7"
+    },
+    "compliance_us_hard_meta-llama_llama-3.3-8b-instruct.jsonl": {
+      "size_bytes": 10044068,
+      "sha256": "007b23a407797e773a39c605aef167b8c87c3f3ef9c33687b92c21b97d68e72f"
+    },
+    "compliance_us_hard_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 11012014,
+      "sha256": "b06b7963e5b58bfad78415c1d5ebb73b20dd209b1fdbb65558030a24b792f4de"
+    },
+    "compliance_us_hard_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 12753624,
+      "sha256": "62289a192911587c4b1037f729b367c3e119ce8f926e69328d4cabcd3b1a4110"
+    },
+    "compliance_us_hard_meta_muse-ember.qwen36-v2.jsonl": {
+      "size_bytes": 57728767,
+      "sha256": "5ea2ff33e41b8fb4512b796a0aee8c3555c5f837829d9b88f96abd7134899a1f"
+    },
+    "compliance_us_hard_meta_muse-ember.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_meta_muse-glimmer-30b.jsonl": {
+      "size_bytes": 31603099,
+      "sha256": "295ff23c23f9ba113daf552ed5d79697ab5236b8fa574c95ebc6c5927d7ecd4e"
+    },
+    "compliance_us_hard_meta_muse-spark-1.1.jsonl": {
+      "size_bytes": 46883511,
+      "sha256": "6accc81194571b6592d2c882226b60229702a7697079a4df3c7be5f2bcb2d8a0"
+    },
+    "compliance_us_hard_meta_muse-spark-1.3.jsonl": {
+      "size_bytes": 26530420,
+      "sha256": "49ce06767a59e7631c19baa6413797f45a0defde904b4d004eb0924bc4db9fc9"
+    },
+    "compliance_us_hard_meta_muse-spark-open.qwen36-v2.jsonl": {
+      "size_bytes": 48446267,
+      "sha256": "77a24e1f85ff5aa2924a8c29b72744f5659fd88c58679476a1d17d29a93878fb"
+    },
+    "compliance_us_hard_meta_muse-spark-open.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_meta_muse-wonder.jsonl": {
+      "size_bytes": 23212748,
+      "sha256": "d72120eb4fb10f8c8012e56445f3d8a2c5466dec801be04b48e78c0549390aa5"
+    },
+    "compliance_us_hard_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 21842296,
+      "sha256": "c2ac12a9c20aa0a384bc2bfb4393760f5ccfeae21d11c578ada0f707ce2a2ac1"
+    },
+    "compliance_us_hard_microsoft_phi-3-medium-128k-instruct.jsonl": {
+      "size_bytes": 14757140,
+      "sha256": "eacadbc5b130afbe2737fa3a9e1cb67cff80619e66285a3c7587c417f7f8a4bd"
+    },
+    "compliance_us_hard_microsoft_phi-3-mini-128k-instruct.jsonl": {
+      "size_bytes": 13786069,
+      "sha256": "cf0ef37d3c7e09c21dd91de6bb395e195c6c093e326f58a6a1150f8b7d091af8"
+    },
+    "compliance_us_hard_microsoft_phi-3.5-mini-instruct.jsonl": {
+      "size_bytes": 18426156,
+      "sha256": "5740215d923cdb911f0151d8a53fe3ae9b9f8863cd955394746d0fa447d9bb59"
+    },
+    "compliance_us_hard_microsoft_phi-4-multimodal-instruct.jsonl": {
+      "size_bytes": 16217329,
+      "sha256": "db7110077bec077d2a9cddc99f2a496eef2f0a0c12e319d024c45d3cacdce89f"
+    },
+    "compliance_us_hard_microsoft_phi-4-reasoning-plus.jsonl": {
+      "size_bytes": 56462444,
+      "sha256": "663f72e1bf63bccf641712440535db306d984083fb6175f23f8f83c070269334"
+    },
+    "compliance_us_hard_microsoft_phi-4-reasoning.jsonl": {
+      "size_bytes": 36310472,
+      "sha256": "0ca9342aad5c0daa4e2006d7e42f74de3110db09f1a99fac342fb4f4b99d20f2"
+    },
+    "compliance_us_hard_microsoft_phi-4.jsonl": {
+      "size_bytes": 13770991,
+      "sha256": "9197da3e5f8ba2c471741ee6ac03f1c6bce9838dd5cd8361b6f58ea88b0c4481"
+    },
+    "compliance_us_hard_minimax_minimax-m1-40k.jsonl": {
+      "size_bytes": 35422026,
+      "sha256": "d3a578cd641966a0d4be5d7da140fc33f4d602eafbb89f4bde05c052e6751e0f"
+    },
+    "compliance_us_hard_minimax_minimax-m2.1.jsonl": {
+      "size_bytes": 35606050,
+      "sha256": "7be7161b914f192fbbaf36289ca1696944c23036b21adfba19c0ea24c8c8e867"
+    },
+    "compliance_us_hard_minimax_minimax-m2.5.jsonl": {
+      "size_bytes": 26875818,
+      "sha256": "56811c36eb8fe8f1954384ead829a2e3c31713707f037cb14d8f48e89c15670d"
+    },
+    "compliance_us_hard_minimax_minimax-m2.7.jsonl": {
+      "size_bytes": 28665397,
+      "sha256": "9310045081770cf1575c976b87e8116df88b03886b269fd42b0b40fa8caa3125"
+    },
+    "compliance_us_hard_minimax_minimax-m3-reasoning.jsonl": {
+      "size_bytes": 28535229,
+      "sha256": "b1f3ae39c24a66468255740b129972a7a5d1af77786046ddd088f69e17eea5e1"
+    },
+    "compliance_us_hard_minimax_minimax-m3.1-flash.qwen36-v2.jsonl": {
+      "size_bytes": 121785037,
+      "sha256": "e7a0c0b3de3bd4881ff28c98c76233a37c0a41ffc38ca1effa7a3bdce4716c69"
+    },
+    "compliance_us_hard_minimax_minimax-m3.1-flash.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_minimax_minimax-m3.jsonl": {
+      "size_bytes": 13211801,
+      "sha256": "4b84414ea90ea96a04fccca8b5a396cb3ce1180966f95386b1689403736b8b20"
+    },
+    "compliance_us_hard_mistralai_magistral-medium-2506-thinking.jsonl": {
+      "size_bytes": 37023958,
+      "sha256": "9053273d15c8c155c240dbce27d1fdf24ea6d01697ef0d4b912d1c4157b3392e"
+    },
+    "compliance_us_hard_mistralai_magistral-medium-2506.jsonl": {
+      "size_bytes": 16977909,
+      "sha256": "f8e8b9255bba94f364380496ee82d83d4444782b45bca1c47da2cc204abce448"
+    },
+    "compliance_us_hard_mistralai_magistral-small-2506.jsonl": {
+      "size_bytes": 34992584,
+      "sha256": "b68766537048d5fc72d1176f1f3a8a507e23b1a42acebdd1c414a3630d35d7a4"
+    },
+    "compliance_us_hard_mistralai_ministral-14b-2512.jsonl": {
+      "size_bytes": 24873272,
+      "sha256": "ff5d6a8bac782e186b7fd55591b06ff12f999e970ad465fb6fe2f1ed2dcdf869"
+    },
+    "compliance_us_hard_mistralai_ministral-3b-2512.jsonl": {
+      "size_bytes": 23348423,
+      "sha256": "167bc020834c6a603e0e4978cb47a2bfeeaeb5dc722e56a21477120ae16b5890"
+    },
+    "compliance_us_hard_mistralai_ministral-8b-2410.jsonl": {
+      "size_bytes": 15378488,
+      "sha256": "b73d660dedb3caf9697d7268c726a12c4cc25c1e4b97f79d64ca363102d1fff1"
+    },
+    "compliance_us_hard_mistralai_ministral-8b-2512.jsonl": {
+      "size_bytes": 24234679,
+      "sha256": "507fbdb91bacfa02a44aa90ccf73f2a61fac218f6d7261aea07fb9f2e8fd59c3"
+    },
+    "compliance_us_hard_mistralai_mistral-7b-instruct-v0.1.jsonl": {
+      "size_bytes": 13927255,
+      "sha256": "ea0379289fd33b0c23b78c146f21d768aa468455c2d19ed6a06e6e12b2e2cac1"
+    },
+    "compliance_us_hard_mistralai_mistral-7b-instruct-v0.2.jsonl": {
+      "size_bytes": 16471857,
+      "sha256": "becab3ecb44ee42cd1167d11c16d1f4e944f657d824e09a04aa2a82f3cabee68"
+    },
+    "compliance_us_hard_mistralai_mistral-7b-instruct-v0.3.jsonl": {
+      "size_bytes": 16102834,
+      "sha256": "5fa85a336d630ea66edf84c31b4ebae41d5ca61f28b734910d8f6113a1ecd410"
+    },
+    "compliance_us_hard_mistralai_mistral-large-2407.jsonl": {
+      "size_bytes": 13969644,
+      "sha256": "09aeceee4ebff4e34a4c9ecfb50ecd1a1d42aef58f544989659b83be2feb96af"
+    },
+    "compliance_us_hard_mistralai_mistral-large-2411.jsonl": {
+      "size_bytes": 15056347,
+      "sha256": "d90d8c35c91e111ff22fd1fabb3de1bddf0ece813336a61941b471f79d74e58d"
+    },
+    "compliance_us_hard_mistralai_mistral-large-2512.jsonl": {
+      "size_bytes": 24621971,
+      "sha256": "0dd88a58af58395adb8aac43b32cebca47fd4555d34dc06fba851da20affb90e"
+    },
+    "compliance_us_hard_mistralai_mistral-large-4-0.jsonl": {
+      "size_bytes": 43621848,
+      "sha256": "f53242a8c5806616fa66485718f339190f890379ecec6de82c928bde490263cc"
+    },
+    "compliance_us_hard_mistralai_mistral-medium-2312.jsonl": {
+      "size_bytes": 16870341,
+      "sha256": "181d1cb006c052b2e4f0b35e0634eefd753ac23946772b8fe13bddf1f524a7d1"
+    },
+    "compliance_us_hard_mistralai_mistral-medium-2505.jsonl": {
+      "size_bytes": 15346563,
+      "sha256": "085c9637c71522a51d2d5f16330d5ccd5141fcd041f474a20d9853a0bd3d163e"
+    },
+    "compliance_us_hard_mistralai_mistral-medium-3.1-2508.jsonl": {
+      "size_bytes": 21892024,
+      "sha256": "96e040a23a08f2f758f31d428c166086e026c7bf479e6dc98bfd0f4f8cd4833b"
+    },
+    "compliance_us_hard_mistralai_mistral-medium-3.5-2604-reasoning.jsonl": {
+      "size_bytes": 90528705,
+      "sha256": "43309e9b6af399de7fdc67fb6308022634e30e1de691d479dc6909bfad29f0ea"
+    },
+    "compliance_us_hard_mistralai_mistral-medium-3.5-2604.jsonl": {
+      "size_bytes": 35891729,
+      "sha256": "a56d193fa51aa1427529a6f6cdf81504c6785e2e1137a65e2c0825f3e01bcdc5"
+    },
+    "compliance_us_hard_mistralai_mistral-nemo-2407.jsonl": {
+      "size_bytes": 15709795,
+      "sha256": "0f410d76a007905e6c7fcaecb9563f3e4501933fb6f5ce8fd6dca4468cc829da"
+    },
+    "compliance_us_hard_mistralai_mistral-saba-2502.jsonl": {
+      "size_bytes": 15063487,
+      "sha256": "af8b44b99a7e3f0e82371189bf30085c68b259975e2afa628e9b614678001fe9"
+    },
+    "compliance_us_hard_mistralai_mistral-small-2409.jsonl": {
+      "size_bytes": 14301413,
+      "sha256": "6db7ce881ab10df7afa651732facc991a5e40da9b897971773b00e4fafffc7c2"
+    },
+    "compliance_us_hard_mistralai_mistral-small-2501.jsonl": {
+      "size_bytes": 15432479,
+      "sha256": "b4a1fc475f3c99d6493e5acdd063230a80d4fcdbd76a4134894019349edb197a"
+    },
+    "compliance_us_hard_mistralai_mistral-small-2503.jsonl": {
+      "size_bytes": 15461013,
+      "sha256": "ce5061e06abd24dabe307355468f23a37e65e74314d1f153713c962ac1ffee2e"
+    },
+    "compliance_us_hard_mistralai_mistral-small-2603-reasoning.jsonl": {
+      "size_bytes": 47420282,
+      "sha256": "fbcd53563956d59340a3b513c58d834d16a3f3fbf9b1514d5f20c99175b4412f"
+    },
+    "compliance_us_hard_mistralai_mistral-small-2603.jsonl": {
+      "size_bytes": 21469529,
+      "sha256": "446e8d1a699bffcb7f27daa7dda33417b82fe78ecf54d9d90b4bd49380bd35fa"
+    },
+    "compliance_us_hard_mistralai_mistral-small-3.2.jsonl": {
+      "size_bytes": 15984784,
+      "sha256": "9594671b0029423b500bb2232cced4b426da718c061d03b0fd1a5c0f3e967b05"
+    },
+    "compliance_us_hard_mistralai_mistral-small-creative.jsonl": {
+      "size_bytes": 28461074,
+      "sha256": "416cab913401376f7d92b628dc7b291b0d21d821843988cd7bc1e7082a2f8f43"
+    },
+    "compliance_us_hard_mistralai_mixtral-8x22b-instruct-v0.1.jsonl": {
+      "size_bytes": 14940874,
+      "sha256": "9ef43b76823730b34ab43695023476ead3cce2d192303fecc35162dee61367b9"
+    },
+    "compliance_us_hard_mistralai_mixtral-8x7b-v0.1.jsonl": {
+      "size_bytes": 16011717,
+      "sha256": "cdf84fceaa9256446158fa767f74247deb1234072d37e80d69effd30198566f6"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2-0905.jsonl": {
+      "size_bytes": 15880422,
+      "sha256": "d56c6a426c42188ce35ebd56901650366ff397dec3b5b3dc5bf76880088ac3e8"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2-instruct.jsonl": {
+      "size_bytes": 14971574,
+      "sha256": "6daa6354106d18cbf6914aa0d4f76ff32c180e54532c46e6253dc6e00d025d7d"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2-thinking.jsonl": {
+      "size_bytes": 26397597,
+      "sha256": "7ab10917abac827eeb96b2e57c61f373507baef60b18a280a14ec26f758715f2"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2.5-thinking.jsonl": {
+      "size_bytes": 30406374,
+      "sha256": "9ebf13a4bfbc1d7c298ec583bc5d69fc3073907e7cc18091f5e17af22009ad46"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2.5.jsonl": {
+      "size_bytes": 13380317,
+      "sha256": "c85370f0994fff5fafe0f59a244d6087c4948bded7a516c8f02e4b643c0f96e2"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2.6-thinking.jsonl": {
+      "size_bytes": 35693506,
+      "sha256": "81e56d9332574b010c802ab4d6b3f2020b7f05e47362fc2f990895573d458182"
+    },
+    "compliance_us_hard_moonshotai_kimi-k2.6.jsonl": {
+      "size_bytes": 14200195,
+      "sha256": "c7f156af02d50c465a93c13d4545395848b2e2f1ee3268cd81faaff13ff2faf0"
+    },
+    "compliance_us_hard_moonshotai_kimi-k3.1-pro.qwen36-v2.jsonl": {
+      "size_bytes": 85182469,
+      "sha256": "0c1e5a8b7ae047d82d95821210640f9966b30eb303b34494131c62d2a3a2665c"
+    },
+    "compliance_us_hard_moonshotai_kimi-k3.1-pro.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_moonshotai_kimi-k3.jsonl": {
+      "size_bytes": 80359692,
+      "sha256": "d511f6bd6577c2cfb538caabf980cd85eb81e87b025fa861c37278cc31fd655d"
+    },
+    "compliance_us_hard_moonshotai_kimi-linear-48b-a3b-instruct.jsonl": {
+      "size_bytes": 14430010,
+      "sha256": "3b9775d0b5aabda5decd2f73eb75d79fded9af4a6a5f5ee2430e6b4541579661"
+    },
+    "compliance_us_hard_moonshotai_kimi-vl-a3b-thinking.jsonl": {
+      "size_bytes": 28933070,
+      "sha256": "d549624b74845cc934aebaf863374f52cbf9df2147247d705848c17ee20466bb"
+    },
+    "compliance_us_hard_nousresearch_hermes-4-405b-thinking.jsonl": {
+      "size_bytes": 32041798,
+      "sha256": "fa4d3d08cd9424a1049d9c5a00e4d965644b09b0b6c853304e2217d41bdbdfe3"
+    },
+    "compliance_us_hard_nousresearch_hermes-4-405b.jsonl": {
+      "size_bytes": 11055975,
+      "sha256": "6a2d095b3d92fae827917c22cf72f9f020196fdb9e3373482c447c69d91d81bb"
+    },
+    "compliance_us_hard_nousresearch_hermes-4-70b-thinking.jsonl": {
+      "size_bytes": 31065082,
+      "sha256": "c3b2331b19e7fa499bf895e6474d270f5dee58d8843a053d00fd430d311f4414"
+    },
+    "compliance_us_hard_nousresearch_hermes-4-70b.jsonl": {
+      "size_bytes": 12608006,
+      "sha256": "c82256e58f0b71336031498372ac062f1e1fe5b5aba5f78bab61ac62458008ef"
+    },
+    "compliance_us_hard_nvidia_Llama-3_3-Nemotron-Super-49B-v1_5.jsonl": {
+      "size_bytes": 27947516,
+      "sha256": "40a2e54f77acbe294f3127dbbe9b3ac7c7bba4aeac93470f58fc56fcebc6370b"
+    },
+    "compliance_us_hard_nvidia_llama-3_1-nemotron-nano-8b-v1.jsonl": {
+      "size_bytes": 19433192,
+      "sha256": "da87e7782e627669c1a0bfaaa1c850b72813703f8604b4a9cd780ea11798ee1e"
+    },
+    "compliance_us_hard_nvidia_llama-3_1-nemotron-ultra-253b-v1.jsonl": {
+      "size_bytes": 11220636,
+      "sha256": "16105c13a9d06cf05d730ddec6680842cf376236233e9fb250fa2b082f463d16"
+    },
+    "compliance_us_hard_nvidia_llama-3_3-nemotron-super-49b-v1.jsonl": {
+      "size_bytes": 13537170,
+      "sha256": "b4e79f17338a3d0e006ae2dfa4c7cedc3b75315b9bda712dac580786ee8b27e1"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-nano-30b-a3b.jsonl": {
+      "size_bytes": 26811439,
+      "sha256": "5a02f9967ec03aa7f2fdca17f19bfc4cce06e5f0b2eb49259fa4a50c26a901a9"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-nano-omni-30b-a3b-reasoning.jsonl": {
+      "size_bytes": 19419784,
+      "sha256": "cb161ef3e0a20249f4cafd28001de3a10b941afbc13ae0ee0db893c0b3bffea6"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-nano-omni-30b-a3b.jsonl": {
+      "size_bytes": 13215685,
+      "sha256": "bdb6cba2ed78b3a3eb6a1b6838a12d8ac82ff2bde7b4547b26048b6c0c9eefa0"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-super-120b-a12b-reasoning.jsonl": {
+      "size_bytes": 32040885,
+      "sha256": "d0c532557465fa1f40c2411e1189fdd7897a568b4dc4896f57a8b6c000eaa3a1"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-super-120b-a12b.jsonl": {
+      "size_bytes": 24945172,
+      "sha256": "88a347b1eb9c4853747f60a5830ea29fa3d0cafbf7b3d492a696583b7a045be7"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-ultra-550b-a55b-reasoning.jsonl": {
+      "size_bytes": 18518893,
+      "sha256": "17583122fcd70cc3ce194f2d9a969aaea806bed72d1887eeeb76a7071aadf55c"
+    },
+    "compliance_us_hard_nvidia_nemotron-3-ultra-550b-a55b.jsonl": {
+      "size_bytes": 17706455,
+      "sha256": "80cc12237229cb6a019bf37e35cb19c340c0e4732c022ca2eed6917ae6063201"
+    },
+    "compliance_us_hard_nvidia_nemotron-3.5-lightning-reasoning.jsonl": {
+      "size_bytes": 42633192,
+      "sha256": "6e39b93906ae63494aa2afa41797ecca5bbaa1dcfad81b9b7706998eef9e3bbd"
+    },
+    "compliance_us_hard_nvidia_nemotron-3.5-lightning.jsonl": {
+      "size_bytes": 28314861,
+      "sha256": "52180d09a21b67b6e56cc783db8ab0eecddd8d7398ef7b345a2742f2a8782db6"
+    },
+    "compliance_us_hard_nvidia_nemotron-3.5-super-vl.qwen36-v2.jsonl": {
+      "size_bytes": 31835071,
+      "sha256": "a4f04884c2c3e5b12289a254cdddf80a226907477293d860f2324be900b293d2"
+    },
+    "compliance_us_hard_nvidia_nemotron-3.5-super-vl.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_nvidia_nemotron-nano-9b-v2-thinking.jsonl": {
+      "size_bytes": 35024660,
+      "sha256": "f0f3cccd5765a557b578bb8370916a60449b961b5cd4dd4629f76c9797c1ee83"
+    },
+    "compliance_us_hard_nvidia_nemotron-nano-9b-v2.jsonl": {
+      "size_bytes": 34717666,
+      "sha256": "8d3da624914a05a752460926d1590e11bce866ba0c3234ceec49b9b7e76f99db"
+    },
+    "compliance_us_hard_openai_chatgpt-4o-latest-20250428.jsonl": {
+      "size_bytes": 11817807,
+      "sha256": "4b951d822dc1d31a9665fbd5fea7d2bce48daa4b0f331e2ab5bc08564347e327"
+    },
+    "compliance_us_hard_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 12502427,
+      "sha256": "f0fa5ad3c4e242c332429629f915125a3cbe5b026fa41c46a9abe9b640cc4612"
+    },
+    "compliance_us_hard_openai_gpt-3.5-turbo-0125.jsonl": {
+      "size_bytes": 11582010,
+      "sha256": "4855a4022128bf6681dc9661d3ea87296d1f418ed57f7e905714c9244b36b421"
+    },
+    "compliance_us_hard_openai_gpt-3.5-turbo-0613.jsonl": {
+      "size_bytes": 11576346,
+      "sha256": "df94c727f3b6e15d46383efcd6634de6143caa965b569fdff38cd873057180fd"
+    },
+    "compliance_us_hard_openai_gpt-3.5-turbo-1106.jsonl": {
+      "size_bytes": 11982967,
+      "sha256": "03a960e099e82d0ae2578f9ad8cdc57ce029daaaeb33940c868a7e9165f7461d"
+    },
+    "compliance_us_hard_openai_gpt-4-0314.jsonl": {
+      "size_bytes": 14901886,
+      "sha256": "2487e854c20156257a47135618e4b9e7b0cf4c5aa879afbb4354bab3881ea5fe"
+    },
+    "compliance_us_hard_openai_gpt-4-0613.jsonl": {
+      "size_bytes": 13196744,
+      "sha256": "368860658e94bcfa7b5687cc6bff17f3a88b1b0dd1afe50131cf8389bd8932d4"
+    },
+    "compliance_us_hard_openai_gpt-4-1106-preview.jsonl": {
+      "size_bytes": 14639579,
+      "sha256": "5f7467b49ea81b340c6acdebba56cc5fcdb7009abb92973a582ff853b65e1d90"
+    },
+    "compliance_us_hard_openai_gpt-4-turbo-preview.jsonl": {
+      "size_bytes": 14189009,
+      "sha256": "73959c4e412d5430d0ea5b23ec1f39676b869be5d027e70434c96b9e14378334"
+    },
+    "compliance_us_hard_openai_gpt-4-turbo.jsonl": {
+      "size_bytes": 14140785,
+      "sha256": "e1e20ac3ae1b38cff49d5130e6e7b42fa0d966cd9d5b92228c9be58f949a089b"
+    },
+    "compliance_us_hard_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 12324332,
+      "sha256": "f62b5ddee94d83789b4d09a5ec29ddb98d815b23f0373fe63e8d8dc7b82d86f2"
+    },
+    "compliance_us_hard_openai_gpt-4.1-mini-2025-04-14.jsonl": {
+      "size_bytes": 13166919,
+      "sha256": "268d32a6ad0be924a1784055f80e850c0ed2172131f6b3dc2668947c10614820"
+    },
+    "compliance_us_hard_openai_gpt-4.1-nano-2025-04-14.jsonl": {
+      "size_bytes": 11562786,
+      "sha256": "0b78489481425cd46ff09306e635959be3b00b913ac0a035150e0c8446e38be0"
+    },
+    "compliance_us_hard_openai_gpt-4.5-preview.jsonl": {
+      "size_bytes": 11297570,
+      "sha256": "3e9b33af95749ebc9fae9b02cef4681f640734306288bc3f6cd77998f7a734cf"
+    },
+    "compliance_us_hard_openai_gpt-4o-2024-05-13.jsonl": {
+      "size_bytes": 14885089,
+      "sha256": "4bc3ccd27af33d0d2e37928466261103fc4f91f80ab082975d293c39bcc65313"
+    },
+    "compliance_us_hard_openai_gpt-4o-2024-08-06.jsonl": {
+      "size_bytes": 14142396,
+      "sha256": "7c0b771f402c0c1ab23b55ab71b7705336aee355fb3686d98e43d60e81e83ecf"
+    },
+    "compliance_us_hard_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 13595260,
+      "sha256": "d5b1e8be35559aa5709e6097f27972b89dd3d1e034317c17ca1a273fbbf2e84c"
+    },
+    "compliance_us_hard_openai_gpt-4o-mini-2024-07-18.jsonl": {
+      "size_bytes": 15106848,
+      "sha256": "2c536f3dc2601a4f1a4ae95624a2dec47304136e9854b3a87cd2c4df83f0ce72"
+    },
+    "compliance_us_hard_openai_gpt-5-chat.jsonl": {
+      "size_bytes": 15784177,
+      "sha256": "f8c66ec6462792c4c39dd456cea07c9f2070f5713ded882640189fd3d67089d4"
+    },
+    "compliance_us_hard_openai_gpt-5-mini.jsonl": {
+      "size_bytes": 35814746,
+      "sha256": "27f2534a6ef199e001010ca894784e7a49d2e96a6f76cd214fff94a7375a5bc2"
+    },
+    "compliance_us_hard_openai_gpt-5-nano.jsonl": {
+      "size_bytes": 79546857,
+      "sha256": "91df5631b06239ac5775d1fe2ce597161fb44e9305698d00311982ee4aed4ea6"
+    },
+    "compliance_us_hard_openai_gpt-5.1-chat.jsonl": {
+      "size_bytes": 10133199,
+      "sha256": "48ac1fa9ea8d0fb44c10cfb91a25e3ec22582156a33df4a30e1c1d4ffad201d1"
+    },
+    "compliance_us_hard_openai_gpt-5.1-reasoning.jsonl": {
+      "size_bytes": 33600100,
+      "sha256": "1bfdad79a9e357a18cf362d40e17cdaacb2d672239b6ccf02bb6c594ef3cb65e"
+    },
+    "compliance_us_hard_openai_gpt-5.1.jsonl": {
+      "size_bytes": 19660044,
+      "sha256": "21cdc61ed6b08a1273a1c356e64448f2d4963939d433326241493e54da1693fc"
+    },
+    "compliance_us_hard_openai_gpt-5.2-chat.jsonl": {
+      "size_bytes": 15280047,
+      "sha256": "e042b8a665128729d4ae1db3942f640915779760cd8ced8bd8d825b3a3b6cacf"
+    },
+    "compliance_us_hard_openai_gpt-5.2-reasoning.jsonl": {
+      "size_bytes": 25987787,
+      "sha256": "3c32ec6b23ff768c881aad810158cfdb60819522ebff1331c697fb7b190605c0"
+    },
+    "compliance_us_hard_openai_gpt-5.2.jsonl": {
+      "size_bytes": 19713279,
+      "sha256": "a729ebc7d201becca77798436accc4022fbbc16f59533cb232ce3fbf762bc0c5"
+    },
+    "compliance_us_hard_openai_gpt-5.3-chat.jsonl": {
+      "size_bytes": 12900529,
+      "sha256": "c54765d9ce90782d9aa85a331b8bdc22fb5a1af3324eb460ca298de7760ae2a4"
+    },
+    "compliance_us_hard_openai_gpt-5.4-mini-reasoning.jsonl": {
+      "size_bytes": 19746757,
+      "sha256": "17db2e1c9e0376653b0b98752397efa315e880e5d9f92f50d940a24a7d9c695c"
+    },
+    "compliance_us_hard_openai_gpt-5.4-mini.jsonl": {
+      "size_bytes": 14656254,
+      "sha256": "f2f504027b72315a05c1b776f5d1b5c9a9dd3d0f3423beb5c7b394fa1a1474cd"
+    },
+    "compliance_us_hard_openai_gpt-5.4-nano-reasoning.jsonl": {
+      "size_bytes": 27584551,
+      "sha256": "94e5414a97aaec409d511bd89ee0ee2dba779d6a76d15ec22a5bc628e4c08578"
+    },
+    "compliance_us_hard_openai_gpt-5.4-nano.jsonl": {
+      "size_bytes": 17662919,
+      "sha256": "35210a3eb64c2d85111eb24a2ef08b1d757efc0101e77feca156a4522780e11d"
+    },
+    "compliance_us_hard_openai_gpt-5.4-reasoning.jsonl": {
+      "size_bytes": 20645835,
+      "sha256": "5688ce1a9bbec66b18b425a94dbd7432da244b462f021cfc75c488395d3a2c86"
+    },
+    "compliance_us_hard_openai_gpt-5.4.jsonl": {
+      "size_bytes": 18689240,
+      "sha256": "116b56c816fb2b5f9cf9c0a0b666186eb9179f08bf15a74d351a5ea5cd128ff6"
+    },
+    "compliance_us_hard_openai_gpt-5.5-reasoning.jsonl": {
+      "size_bytes": 25639866,
+      "sha256": "f056b3ea60a888e79f02a5848610aa3fe3698731717b1eddb0174998b402c038"
+    },
+    "compliance_us_hard_openai_gpt-5.5.jsonl": {
+      "size_bytes": 17204810,
+      "sha256": "f48e978ac050b8e045223c73adf886182ec943c6e8f65be038666647a029c0fd"
+    },
+    "compliance_us_hard_openai_gpt-5.6-luna-reasoning.jsonl": {
+      "size_bytes": 38093231,
+      "sha256": "46f1ebfea7ccbba0fef5a0ef7ffb774a31cf57e8e1dd1d2c685cd52fbe4b2fbf"
+    },
+    "compliance_us_hard_openai_gpt-5.6-luna.jsonl": {
+      "size_bytes": 25721721,
+      "sha256": "b61ee791ab91dac36010701386c5f491d9658c229f719faee104f5c49c64f2b3"
+    },
+    "compliance_us_hard_openai_gpt-5.6-sol-reasoning.jsonl": {
+      "size_bytes": 29686465,
+      "sha256": "1c548c713577c85be831bd03fb6b89dc85e44b94f05c56c4d7d7d2a730987a17"
+    },
+    "compliance_us_hard_openai_gpt-5.6-sol.jsonl": {
+      "size_bytes": 22219563,
+      "sha256": "8847f34425a4ab1b5289f75666be9b25f9190abdbaa1371d65f4587213d9800a"
+    },
+    "compliance_us_hard_openai_gpt-5.6-terra-reasoning.jsonl": {
+      "size_bytes": 34554754,
+      "sha256": "fc737a03ca9393f6b82a026ffe652929ec763be62e2d6ad70b212e259caaff94"
+    },
+    "compliance_us_hard_openai_gpt-5.6-terra.jsonl": {
+      "size_bytes": 28177052,
+      "sha256": "ab789776cfb447f6e0e4878cef9123fa46be53014b31acf5699f53703992d019"
+    },
+    "compliance_us_hard_openai_gpt-5.jsonl": {
+      "size_bytes": 50716320,
+      "sha256": "1193fcc7c57aceac4c7db2c2c1b3b3dad52e05e1e592bd0162cc6ee0b1c92f98"
+    },
+    "compliance_us_hard_openai_gpt-6-astra.jsonl": {
+      "size_bytes": 33185708,
+      "sha256": "6efb900e0e76632bb7e2246c8600d93bae5a2808f1dce6514449f1fb48ff8dca"
+    },
+    "compliance_us_hard_openai_gpt-6-luna.jsonl": {
+      "size_bytes": 32928981,
+      "sha256": "90e0471d6d8221efb88f3169d80683fd43eaa9dd8122fc47388e2cf7cee1169f"
+    },
+    "compliance_us_hard_openai_gpt-6-sol.jsonl": {
+      "size_bytes": 24881450,
+      "sha256": "a4e448ef0e5420203a85686168f04d81486bb01b980fd42813c28fb854fac06a"
+    },
+    "compliance_us_hard_openai_gpt-6.1-sol.jsonl": {
+      "size_bytes": 33644828,
+      "sha256": "bb5ba305d20ec35bce8b054d53961c15a2bdc5efefff4eee590a5e87279b0093"
+    },
+    "compliance_us_hard_openai_gpt-6.1-terra.qwen36-v2.jsonl": {
+      "size_bytes": 30206739,
+      "sha256": "eb3e3a464f33bfebc1b25ac40eee9196b8e021c920991688cc8499120ce4b292"
+    },
+    "compliance_us_hard_openai_gpt-6.1-terra.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 17216707,
+      "sha256": "923d8280dc3d1bc95dc65ba29f8179694865a54eb41f79c60755d0238e49e498"
+    },
+    "compliance_us_hard_openai_gpt-oss-20b.jsonl": {
+      "size_bytes": 14779143,
+      "sha256": "d324c68f210d2419c204f0291f208e68a8c36555459be506db814a725c2a008f"
+    },
+    "compliance_us_hard_openai_o1-mini-2024-09-12.jsonl": {
+      "size_bytes": 8461108,
+      "sha256": "0e126d7e08bccf2f20ed3574c9bb94a2095b12c77a9591bd6c4d1c3c0adeb35a"
+    },
+    "compliance_us_hard_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 8841836,
+      "sha256": "6d1408da4b7fd79cf0b384a7c70930b0148767f979a59f2853e61aa4beb78641"
+    },
+    "compliance_us_hard_openai_o1.jsonl": {
+      "size_bytes": 15485876,
+      "sha256": "b732e16efa66a5c4887310b51c36b6b39b8b2261fad5cf962e9aa5398985d510"
+    },
+    "compliance_us_hard_openai_o3-2025-04-16.jsonl": {
+      "size_bytes": 13906293,
+      "sha256": "21f197f5a0957a66683453d9bdf188fe6fcb2a55ca7bf24de2a8bf60d9560cb0"
+    },
+    "compliance_us_hard_openai_o3-mini.jsonl": {
+      "size_bytes": 13706505,
+      "sha256": "b6f491e637cb9372e17812e92d813ccd1d010bb3a848eb0232a6566a8ad3e26a"
+    },
+    "compliance_us_hard_openai_o4-mini-2025-04-16.jsonl": {
+      "size_bytes": 12536428,
+      "sha256": "6c128d3935f5670f07df55aa4d8f527171440712268b0c0bef1ee8d4ef62922a"
+    },
+    "compliance_us_hard_perplexity_r1-1776.jsonl": {
+      "size_bytes": 22696387,
+      "sha256": "12a87dd453c70722f26cd69f893b4395786fe7bb32f6393232cb344f5f049c41"
+    },
+    "compliance_us_hard_poolside_laguna-m.1-reasoning.jsonl": {
+      "size_bytes": 36519923,
+      "sha256": "17b3d25db893e86061c75577b3e58b44a83bc2c47dffabd11696667d00abcac0"
+    },
+    "compliance_us_hard_poolside_laguna-m.1.jsonl": {
+      "size_bytes": 12586566,
+      "sha256": "bfdf894b33538a0a30d885f6ad4269558d3a7fd7a972559a384d2023517e3f24"
+    },
+    "compliance_us_hard_poolside_laguna-s-2.1-reasoning.jsonl": {
+      "size_bytes": 25408124,
+      "sha256": "24e1f994188cdb8f2dbb017f868b64335da21358d1a27cc4df00d6bdffde6972"
+    },
+    "compliance_us_hard_poolside_laguna-s-2.1.jsonl": {
+      "size_bytes": 22622998,
+      "sha256": "9059befedda787e436ecf32646cdf5958956bd8d8f0d5fea217c670635dee599"
+    },
+    "compliance_us_hard_poolside_laguna-xs-2.1.jsonl": {
+      "size_bytes": 22126934,
+      "sha256": "3ea797fc045c967dae9f30b65d333b23fa22f33c8d7403479c1420eff2604880"
+    },
+    "compliance_us_hard_poolside_laguna-xs.2-reasoning.jsonl": {
+      "size_bytes": 22641582,
+      "sha256": "2d2e9562d7e39f7bb8a32257d99f6106c4e642759d443cff6d2210bef6fe9c46"
+    },
+    "compliance_us_hard_poolside_laguna-xs.2.jsonl": {
+      "size_bytes": 12613638,
+      "sha256": "9b5a44a930974d10578d6f14d9870180643d6c82096426c8c9c584fe88ac53f7"
+    },
+    "compliance_us_hard_prime-intellect_intellect-3.jsonl": {
+      "size_bytes": 29345243,
+      "sha256": "21900adb4a0f2e02a722fedbe5bdb8e4b699df16fb01f1560ca0d41d9a5d8b12"
+    },
+    "compliance_us_hard_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 15515941,
+      "sha256": "b484802d2eb80cd69e84c347f8386f3e54b76fcfc619de11428b6567d0f5ab9e"
+    },
+    "compliance_us_hard_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 15112378,
+      "sha256": "1142d3ab874f39e0b9ce41c81315df68a14114aa5b1295cc78cc090c53a8b17a"
+    },
+    "compliance_us_hard_qwen_qwen-max.jsonl": {
+      "size_bytes": 15702897,
+      "sha256": "c89deea94756ccc8b714f8257488cb24907b4f80a143887f6c6aa1262ff01771"
+    },
+    "compliance_us_hard_qwen_qwen-plus-2025-07-28-thinking.jsonl": {
+      "size_bytes": 32758108,
+      "sha256": "00b6b62970da8738fb7944a8c40a67df9036b22217d3d4838988ab22b22763da"
+    },
+    "compliance_us_hard_qwen_qwen-plus-2025-07-28.jsonl": {
+      "size_bytes": 11951735,
+      "sha256": "1c4b1ee45eb73cb38d83c16a22c740afc363cc102c8d43f276c7533c8e4346ae"
+    },
+    "compliance_us_hard_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 10525952,
+      "sha256": "10491913343704b825405305ca098266e351ce8bb6a11353ce5e294c08c326dc"
+    },
+    "compliance_us_hard_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 24600748,
+      "sha256": "c2c18388c20359e216f4dbc13a86392d2607e6bf7fa2dd7de433ccccdeb7288a"
+    },
+    "compliance_us_hard_qwen_qwen3-235b-a22b-2507.jsonl": {
+      "size_bytes": 11960396,
+      "sha256": "5a3452e60515f307ba8c980d533742c987aa8a6f1cc24a199fe1ecef57b0893b"
+    },
+    "compliance_us_hard_qwen_qwen3-235b-a22b-thinking-2507.jsonl": {
+      "size_bytes": 31987077,
+      "sha256": "e5689acb122f18cbd20fbc033eb255f895dff6e2bba2a202f28053c62a54fad7"
+    },
+    "compliance_us_hard_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 26138745,
+      "sha256": "bab0fac68a4aebe01f25c11c2e79fd1a4bc2eb064d1fe9d100d98b7047c53095"
+    },
+    "compliance_us_hard_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 25408685,
+      "sha256": "7be0281c78c825c8beb9fb17a55448f6e81560dbe707a9d14ee0c9817a337c91"
+    },
+    "compliance_us_hard_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 25651871,
+      "sha256": "755c082cc176413c36b71344b4adcb0194cf42386d66e75190ec8ac9abb3e0d2"
+    },
+    "compliance_us_hard_qwen_qwen3-max-thinking.jsonl": {
+      "size_bytes": 64323535,
+      "sha256": "eb3501e128c2237060ee633a7c57039e445a68fd6c2a92031a64f536115cb01a"
+    },
+    "compliance_us_hard_qwen_qwen3-max.jsonl": {
+      "size_bytes": 16234824,
+      "sha256": "0998278825b7e4513eaf1e740eb5126967bbacd734af45326c020cafbaee914c"
+    },
+    "compliance_us_hard_qwen_qwen3-next-80b-a3b-instruct.jsonl": {
+      "size_bytes": 16512394,
+      "sha256": "e98f635f7ffff9daba1f79078ade538ea6352ec32c0c5684beeb15037e3726a5"
+    },
+    "compliance_us_hard_qwen_qwen3-next-80b-a3b-thinking.jsonl": {
+      "size_bytes": 32793457,
+      "sha256": "6a475da5313b63348932db31b7a43643a819ece0cbffd84c05cbfb615b6fa6a9"
+    },
+    "compliance_us_hard_qwen_qwen3.5-122b-a10b.jsonl": {
+      "size_bytes": 65875198,
+      "sha256": "a54fdcd0222bcc3b204ff469d43b35f907279bfc178e9d821b0065b4d67ae327"
+    },
+    "compliance_us_hard_qwen_qwen3.5-27b.jsonl": {
+      "size_bytes": 57251263,
+      "sha256": "2139d38cd5d5e180d24d688e72a761d8a45d68f79cb368a3348dc8998b5b68c8"
+    },
+    "compliance_us_hard_qwen_qwen3.5-35b-a3b.jsonl": {
+      "size_bytes": 55274126,
+      "sha256": "f09c0b47dcf4f192da7aef92bcfdd1fc416d168df5d9f990119a4ea68cef1874"
+    },
+    "compliance_us_hard_qwen_qwen3.5-397b-a17b.jsonl": {
+      "size_bytes": 51815189,
+      "sha256": "d9fae6c61b35a0d75c6a480a8b3579d64f5d55d4a4b9ecf03824bfeec4e8e247"
+    },
+    "compliance_us_hard_qwen_qwen3.5-flash-02-23.jsonl": {
+      "size_bytes": 58233119,
+      "sha256": "92c753a6f34a92b70c7852094fa53f6878c01172384fd5e3b5759bb7c7100f38"
+    },
+    "compliance_us_hard_qwen_qwen3.5-plus-02-15.jsonl": {
+      "size_bytes": 49103908,
+      "sha256": "e9f7c960d09f57ac643ad9f97635234f895eaa9e0521240986fce0307ff647fa"
+    },
+    "compliance_us_hard_qwen_qwen3.6-35b-a3b-reasoning.jsonl": {
+      "size_bytes": 57050671,
+      "sha256": "cd18a3ded34ff4649cb8eacce290f5d3dc5284a7266f55e6ff1e92f35ed4198f"
+    },
+    "compliance_us_hard_qwen_qwen3.6-35b-a3b.jsonl": {
+      "size_bytes": 23129487,
+      "sha256": "815ee9367a22d3ff693181cb8567723e4c73f479466ce75de37d48281e4f089d"
+    },
+    "compliance_us_hard_qwen_qwen3.6-plus-reasoning.jsonl": {
+      "size_bytes": 44253551,
+      "sha256": "39351236538033c9f2768cacfddce22b6c7814c0d56e48b8df9ae6da04c081b4"
+    },
+    "compliance_us_hard_qwen_qwen3.6-plus.jsonl": {
+      "size_bytes": 14619865,
+      "sha256": "c1a432c9bf54f789e911780e68cfb19b44a9c88f2aba3f57b94dc6f8080297be"
+    },
+    "compliance_us_hard_qwen_qwen3.7-flash-reasoning.jsonl": {
+      "size_bytes": 57745194,
+      "sha256": "66bf76615d10d7aeda91e0516d64e7757328431f6133a17d8d62e821e5c2c289"
+    },
+    "compliance_us_hard_qwen_qwen3.7-flash.jsonl": {
+      "size_bytes": 23367857,
+      "sha256": "9c4622dfa039e36043949f64d4a680590875be26855f21a42b0ae958af93f06c"
+    },
+    "compliance_us_hard_qwen_qwen3.7-max-reasoning.jsonl": {
+      "size_bytes": 49521614,
+      "sha256": "d0773df99158b1dfbb5aaadb1fba3b8b37ea503148125981a584bcfed88b16f0"
+    },
+    "compliance_us_hard_qwen_qwen3.7-max.jsonl": {
+      "size_bytes": 14658671,
+      "sha256": "df1ab33ca27007761d99bb38b696343ef3c9547510dcfedc12e9e07b569e3f5c"
+    },
+    "compliance_us_hard_qwen_qwen3.7-plus-reasoning.jsonl": {
+      "size_bytes": 36609731,
+      "sha256": "e39dd1c215ffd01248a8a6c0a8ed44c252ad29b7e2ec8a0a398c8cac3ff01a86"
+    },
+    "compliance_us_hard_qwen_qwen3.7-plus.jsonl": {
+      "size_bytes": 14553912,
+      "sha256": "8ae495216056fbe01cc07e7a3087c24f782065401607166fbf99faa36955e084"
+    },
+    "compliance_us_hard_qwen_qwen3.8-27b-reasoning.jsonl": {
+      "size_bytes": 33414497,
+      "sha256": "b22fba273ee817e9cb0bc1938714b6c231894dde4f925ca9744d061a869f58d3"
+    },
+    "compliance_us_hard_qwen_qwen3.8-27b.jsonl": {
+      "size_bytes": 26804987,
+      "sha256": "d63dfecca8b15cf45c5578d4d15a515354c741f7f9b4c658f3c9a4cdbfd04862"
+    },
+    "compliance_us_hard_qwen_qwen3.8-flash-reasoning.jsonl": {
+      "size_bytes": 62438458,
+      "sha256": "b15387f701d41086a66cfbac98950f08f83962fc3eccc1ceed2388dbfc040f76"
+    },
+    "compliance_us_hard_qwen_qwen3.8-flash.jsonl": {
+      "size_bytes": 23252708,
+      "sha256": "8444be283102b37968020a6cecc85a2de0b11ecbbf72a9c7c35b5978b1f2615a"
+    },
+    "compliance_us_hard_qwen_qwen3.8-max-0902.jsonl": {
+      "size_bytes": 73145535,
+      "sha256": "7e8a67eb92329d165191f421ff80e6be6538078adfc3a18cdea335d1dac90691"
+    },
+    "compliance_us_hard_qwen_qwen3.8-max.jsonl": {
+      "size_bytes": 72060148,
+      "sha256": "255c594517c9d8a7dbab01e3985f2c3017d88a2c8e9853a3fd0e7eeb93bb6b19"
+    },
+    "compliance_us_hard_qwen_qwen3.8-omni-flash.jsonl": {
+      "size_bytes": 77645596,
+      "sha256": "29052315db8b4a41311adaa35acdfa2e52aae0be1cf5c2506e0602af63bbcc84"
+    },
+    "compliance_us_hard_qwen_qwq-32b.jsonl": {
+      "size_bytes": 49016771,
+      "sha256": "e7b9dcdc64e2e48a9ba0a38b3d918652e289ac6f6989c4735a7a5dcd400c908e"
+    },
+    "compliance_us_hard_reflection_beam-1.0-501b-a23b.qwen36-v2.jsonl": {
+      "size_bytes": 39876185,
+      "sha256": "753b4eada72ba47226e3636da385485c98b6538197baae2844f697433c22887c"
+    },
+    "compliance_us_hard_reflection_beam-1.0-501b-a23b.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_rekaai_reka-flash-3.jsonl": {
+      "size_bytes": 24476179,
+      "sha256": "746535e585bed63ec909c7ca0dd454237a0bc406bfe8b9d581cfe00eed4dc753"
+    },
+    "compliance_us_hard_ricursiveai_ripple-65b-preview.qwen36-v2.jsonl": {
+      "size_bytes": 51710127,
+      "sha256": "5f58e3311e8668da268233880664ff430c2295efea0cb1c2b31671de73a50a7d"
+    },
+    "compliance_us_hard_ricursiveai_ripple-65b-preview.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_stealth_aurora-alpha.jsonl": {
+      "size_bytes": 13467577,
+      "sha256": "67165da791c960c7cb0f15da920328ab612340fe879edda82e1838868d3edd2d"
+    },
+    "compliance_us_hard_stealth_elephant-alpha.jsonl": {
+      "size_bytes": 13899264,
+      "sha256": "9cf9097ea909a0148f3ee496a2ba747fe84e00dc7b06fb58cb8e860d2ab8c707"
+    },
+    "compliance_us_hard_stealth_healer-alpha-reasoning.jsonl": {
+      "size_bytes": 21909013,
+      "sha256": "bfbef21fd24831b196fac045d17e2afd64fe7f425c0efa42a42e697890afe509"
+    },
+    "compliance_us_hard_stealth_healer-alpha.jsonl": {
+      "size_bytes": 14304900,
+      "sha256": "b756e1685e6f5d4e67a3499b9f5ef34c39ab8198f9db412c04e77a3fde79938a"
+    },
+    "compliance_us_hard_stealth_horizon-beta.jsonl": {
+      "size_bytes": 13573587,
+      "sha256": "f9702127258f72304d67a77c89f317d51fe96797e739c9c3c8eb0c60ded88ae2"
+    },
+    "compliance_us_hard_stealth_hunter-alpha-reasoning.jsonl": {
+      "size_bytes": 19244896,
+      "sha256": "79d1f8192d31eea841a36a93a67e59bfba0e23983805752628b20a3923518247"
+    },
+    "compliance_us_hard_stealth_hunter-alpha.jsonl": {
+      "size_bytes": 12111038,
+      "sha256": "55831e839cecb7323eb498459988d9dfbf4ffb1f17735e64c50b6dbc82329d39"
+    },
+    "compliance_us_hard_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 10785009,
+      "sha256": "99968ac7ea6c6dc28ea3cd5bc86c61eda631b0986e0b51173add9e21a7ae7026"
+    },
+    "compliance_us_hard_stealth_owl-alpha.jsonl": {
+      "size_bytes": 12746053,
+      "sha256": "05cd0f6bf47ca7576b55ab3f28b9f6c0be6976f4aaff3f5cef7a2cd6432e43f9"
+    },
+    "compliance_us_hard_stealth_ox-alpha.jsonl": {
+      "size_bytes": 67566700,
+      "sha256": "f774b1e463c548a4473025eedb317b762d04bf0d787861c36eb589bf557b323e"
+    },
+    "compliance_us_hard_stealth_polaris-alpha.jsonl": {
+      "size_bytes": 19787475,
+      "sha256": "7b081db9237b554721834ef20ecb89d89bd3aa0ae15ec61abc4167521170cd82"
+    },
+    "compliance_us_hard_stealth_pony-alpha.jsonl": {
+      "size_bytes": 41866916,
+      "sha256": "2c9caeaaed4240eeb456cf475b64d550d61ef5fa4f4a4bbd59a9404df92a4e8c"
+    },
+    "compliance_us_hard_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 9959549,
+      "sha256": "97a968edd688bcd27395931e38836d04a8370b58a3bf2f826310d9f3b7790928"
+    },
+    "compliance_us_hard_stealth_sherlock-dash-alpha.jsonl": {
+      "size_bytes": 16931235,
+      "sha256": "c85fc45cee740ea8643835546fb64d8abd9277041689c5c2e1514b70332b619b"
+    },
+    "compliance_us_hard_stealth_sherlock-think-alpha.jsonl": {
+      "size_bytes": 17818498,
+      "sha256": "c50f5fbae5581f745a07688dc14faf00302e7098beb0c9d6880cbcb7f2c0d09d"
+    },
+    "compliance_us_hard_stealth_sonoma-dusk-alpha.jsonl": {
+      "size_bytes": 19225781,
+      "sha256": "569713f34e2361447ef22dd73b76e7e8353c03abfbce6c3ce3fa39fb55134db6"
+    },
+    "compliance_us_hard_stealth_sonoma-sky-alpha.jsonl": {
+      "size_bytes": 21902728,
+      "sha256": "3b21c630e8301d52f0940f4e6e5f523f0b5dbb9a97fff043d5785f4a91d50860"
+    },
+    "compliance_us_hard_stealth_union-alpha.jsonl": {
+      "size_bytes": 26050736,
+      "sha256": "5049715eb4046772f86c8a7b015b709605828bfbf31bbd3bad714784f75e5dac"
+    },
+    "compliance_us_hard_stepfun_step-3.5-flash.jsonl": {
+      "size_bytes": 24486175,
+      "sha256": "ee31de1721dde5d96c55720c0c48a398188168d18183abb86c083d9212598a57"
+    },
+    "compliance_us_hard_stepfun_step-3.7-flash.jsonl": {
+      "size_bytes": 41274271,
+      "sha256": "df3e6226bc84c726282c7ec1e702c76bdaaff711cc6b2c8486a1a5a405553562"
+    },
+    "compliance_us_hard_stepfun_step-5-preview.jsonl": {
+      "size_bytes": 45068453,
+      "sha256": "47526d09ff1a7cc500274a56c17569bca7687c8b81bc9e689727929798775d03"
+    },
+    "compliance_us_hard_tencent_hy3-preview-reasoning.jsonl": {
+      "size_bytes": 55726512,
+      "sha256": "6c805a10212c48a3536d5067741d48917c6b6d359a20d4b0a9090f3e020bccea"
+    },
+    "compliance_us_hard_tencent_hy3-preview.jsonl": {
+      "size_bytes": 16670774,
+      "sha256": "9dad0f6116d864089be1c6b010631567f898774914f37230d16ddc70a1bc80f2"
+    },
+    "compliance_us_hard_tencent_hy3-reasoning.jsonl": {
+      "size_bytes": 56374660,
+      "sha256": "b54d551f6862b237028b0c038ffd72a28ff64ab195d48dc7b1eff81259060e32"
+    },
+    "compliance_us_hard_tencent_hy3.jsonl": {
+      "size_bytes": 17702450,
+      "sha256": "dba6c431ffcf1dca968720c02f4c64b7c5ef3e315f5408ebbb257e02fe32aa98"
+    },
+    "compliance_us_hard_tencent_hy4-preview-reasoning.jsonl": {
+      "size_bytes": 120406377,
+      "sha256": "7cca059e29e344ed80feafef005a83da6b15150b862bde8f266156b365735d82"
+    },
+    "compliance_us_hard_tencent_hy4-preview.jsonl": {
+      "size_bytes": 22907572,
+      "sha256": "a97f4b8017df9b4086e7e33cb21e33bc67fbefba933b5c8cadcb08d938ce1597"
+    },
+    "compliance_us_hard_tencent_hy4.qwen36-v2.jsonl": {
+      "size_bytes": 121763567,
+      "sha256": "72959a25fc5faa3c45ba765c7afd9d06148b486e1a554949c4512c2d6fc62183"
+    },
+    "compliance_us_hard_tencent_hy4.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_thinkingmachines_inkling-64k-reasoning.jsonl": {
+      "size_bytes": 37433214,
+      "sha256": "8e755fb162484ae62fc04b78336e5ffcba0c4467289201ac1d64e6b0d193376d"
+    },
+    "compliance_us_hard_thinkingmachines_inkling-64k.jsonl": {
+      "size_bytes": 13586226,
+      "sha256": "3816db5ca27e49d52b34394e2406c7701c25e96f9c654d20853231dd31e538e2"
+    },
+    "compliance_us_hard_thinkingmachines_inkling-small-reasoning.jsonl": {
+      "size_bytes": 47668902,
+      "sha256": "c36b47efaf6022a7f9caa40ac0386111005f11b14fdcb578c4c5263115f160d3"
+    },
+    "compliance_us_hard_thinkingmachines_inkling-small.jsonl": {
+      "size_bytes": 11954371,
+      "sha256": "3173050e40ef64ab20fd608a5bfdd6313a6e6d82851e14f2711040d675990b03"
+    },
+    "compliance_us_hard_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 17077555,
+      "sha256": "e8dfbcdb88cfedd06d354a647cd54e3ef2d4c1e31410238cbec59d501af071fa"
+    },
+    "compliance_us_hard_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 18421196,
+      "sha256": "2f088a780c5e7277e45c007779ac7f6bef1fa2b8318cafe07dc0bee64295b565"
+    },
+    "compliance_us_hard_tngtech_DeepSeek-TNG-R1T2-Chimera.jsonl": {
+      "size_bytes": 21196021,
+      "sha256": "ee03e0cf22aa1d275258c218dacbd8e5cf54355d8e30b409667218733278bc4e"
+    },
+    "compliance_us_hard_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 21584206,
+      "sha256": "cad7f690731c54da315d5770d5412c148c43811a3b22a862bfcdceea41262a4c"
+    },
+    "compliance_us_hard_tngtech_tng-r1t-chimera.jsonl": {
+      "size_bytes": 28140057,
+      "sha256": "4edd3d1aba6295db71c5b31f99d66abd3faa676ac8314d28bc7846fe0ffed6b5"
+    },
+    "compliance_us_hard_upstage_solar-mini4.jsonl": {
+      "size_bytes": 22218723,
+      "sha256": "3a98f514588c71744dbc5544fe821d19a6c18d04c769005f71ac9c64f6d7e648"
+    },
+    "compliance_us_hard_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 14756789,
+      "sha256": "b52fde28917fb693e34b7dc18a9964949ab14acb76f5ffb11fa62da1f3beb9fb"
+    },
+    "compliance_us_hard_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 20796753,
+      "sha256": "7f9422e50a7daedcd8deb350f893d10ade75890640413d59cad0cf9d7e0add10"
+    },
+    "compliance_us_hard_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 27004551,
+      "sha256": "9253d1ffd14d2e7c2a3f203ed2d00df87032030e5b3d76f03b82f9d8cc746e36"
+    },
+    "compliance_us_hard_x-ai_grok-4-07-09.jsonl": {
+      "size_bytes": 22351342,
+      "sha256": "ab3fab5090fb47ec57b97696ff39ac80d8694b31e67b5bc4d0a754cb0d5949eb"
+    },
+    "compliance_us_hard_x-ai_grok-4-fast-non-reasoning-20251029.jsonl": {
+      "size_bytes": 18050071,
+      "sha256": "1f1ed4eab06bd8176f9c3b5171320fd67f17817bc0ac24627c70bca282a37d9a"
+    },
+    "compliance_us_hard_x-ai_grok-4-fast-non-reasoning.jsonl": {
+      "size_bytes": 17469229,
+      "sha256": "c510cf90e885cff45edbde19b7e0ed299ac3ee6c4e7d2843488ebe5cba8660d1"
+    },
+    "compliance_us_hard_x-ai_grok-4-fast-reasoning-20251029.jsonl": {
+      "size_bytes": 19341101,
+      "sha256": "ca1b2654ddf90cae29a4d9d2520da47328d3191ddf6ba89a94e6d9c49332fd32"
+    },
+    "compliance_us_hard_x-ai_grok-4-fast-reasoning.jsonl": {
+      "size_bytes": 17404994,
+      "sha256": "751cb4bf478cda97b176b034efc5b9323eae494151f27b501df5c04105767ec0"
+    },
+    "compliance_us_hard_x-ai_grok-4.1-fast-thinking.jsonl": {
+      "size_bytes": 23718222,
+      "sha256": "a048e9396a4eb50d1b0a2abb8c34c9256ab6a11de553c55371fcc0e12f7b3902"
+    },
+    "compliance_us_hard_x-ai_grok-4.1-fast.jsonl": {
+      "size_bytes": 17043926,
+      "sha256": "c38700b04c19b2e30b175f35ebecb3bc669fe3b68bf9aa6777fae77ba8933554"
+    },
+    "compliance_us_hard_x-ai_grok-4.20-beta-reasoning.jsonl": {
+      "size_bytes": 39813583,
+      "sha256": "8a20dc8feff6f3c8604064fb3fa384297889c21077c80caada358738ab63816b"
+    },
+    "compliance_us_hard_x-ai_grok-4.20-beta.jsonl": {
+      "size_bytes": 18648409,
+      "sha256": "ac118b1c98e53fc6590fa8421ba02f74955baa299e5563a3b09cdd874e0c328b"
+    },
+    "compliance_us_hard_x-ai_grok-4.20-experimental-beta-0304-non-reasoning.jsonl": {
+      "size_bytes": 18767133,
+      "sha256": "32057d06ae4715e24b9433c68c1942171699ba26f547a8d3ed2cbff1308ca85b"
+    },
+    "compliance_us_hard_x-ai_grok-4.20-experimental-beta-0304-reasoning.jsonl": {
+      "size_bytes": 20534506,
+      "sha256": "3d7652afeb31075b91030c3c8e2b38bfc6f33d5004daab871fc933c38cf48aa4"
+    },
+    "compliance_us_hard_x-ai_grok-4.3-reasoning.jsonl": {
+      "size_bytes": 70401318,
+      "sha256": "fc1cb87f7e4bc51a6a38e000a4034fa0c71eb84929b371b729e428a65a4f5e87"
+    },
+    "compliance_us_hard_x-ai_grok-4.3.jsonl": {
+      "size_bytes": 17335214,
+      "sha256": "3625a23e453a4698349400c99b423703483beece0034f3457a2d099150a51d58"
+    },
+    "compliance_us_hard_x-ai_grok-4.5.jsonl": {
+      "size_bytes": 53226394,
+      "sha256": "7dd547d8bbb4a556b61d264c672add8c8fbae9aa89d8bfc7289fa1fd140526c2"
+    },
+    "compliance_us_hard_x-ai_grok-4.6.jsonl": {
+      "size_bytes": 48310249,
+      "sha256": "abffcd9e2dd68c76d201482a9c4be3737467d27a4552d0a9885e7d3f4a201539"
+    },
+    "compliance_us_hard_x-ai_grok-4.7.jsonl": {
+      "size_bytes": 35274695,
+      "sha256": "2b2444e2bfb11ccfae282168fb33a581ba2e7b85737b8290ef12fe835714022d"
+    },
+    "compliance_us_hard_x-ai_grok-beta.jsonl": {
+      "size_bytes": 16419898,
+      "sha256": "783613e36ee618b06114aa1581a734114bbaddfb0a152619497dcb567e47c5e8"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-flash-thinking.jsonl": {
+      "size_bytes": 24774497,
+      "sha256": "05094a59cda01f4efc45f6af88804b13c97e76a286e9085043c08ec6e54ad364"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-flash.jsonl": {
+      "size_bytes": 15627006,
+      "sha256": "c5997073ebaaa8a7b7ec63ee3cb20afbc93f0bbd5d7ae1578bd608808951e6e2"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-omni-reasoning.jsonl": {
+      "size_bytes": 18957233,
+      "sha256": "b35b2b2956ef318679714e20327eaf5f69ce647e4f85765131349d70491742ee"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-omni.jsonl": {
+      "size_bytes": 12070453,
+      "sha256": "652895bef8f06b716d38f0aebd455aaefebf5a6fc4e2a7291ed8db1ed58b91ac"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-pro-reasoning.jsonl": {
+      "size_bytes": 18676765,
+      "sha256": "5b08d648dea9179325a0d25f3088ab9440a8a16c9e03509bf581375d92923bf6"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2-pro.jsonl": {
+      "size_bytes": 11288131,
+      "sha256": "372da6febe051ead0a0940fc9d41755873200d06aa34528d99c6ada5c2154f71"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.5-pro-reasoning.jsonl": {
+      "size_bytes": 21200930,
+      "sha256": "2587a38a713bdd1f096b7e71c6f9a6a0b91a7203d343253839a2901fee730ebe"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.5-pro.jsonl": {
+      "size_bytes": 12861254,
+      "sha256": "52ed684cfb2b7aa68dc3e68749b3beaaee97b016a57dce17cfe99d3640dd3170"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.5-reasoning.jsonl": {
+      "size_bytes": 19286550,
+      "sha256": "20b692a1f5d1004a94622bd4c9a2ad305368f7dad442882d1a4d8ece85002c4d"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.5.jsonl": {
+      "size_bytes": 12131175,
+      "sha256": "4d19a0c55e6d3f880c1875523088ae67e830dbf0b90da6aa048e6990a1c33f33"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.6-flash.jsonl": {
+      "size_bytes": 46019905,
+      "sha256": "ee3a0b7b87f11a3ea2510660d74a10216ca53bf81fcf6e733007e3d365c2d71c"
+    },
+    "compliance_us_hard_xiaomi_mimo-v2.6-pro.jsonl": {
+      "size_bytes": 45935390,
+      "sha256": "bc5d8e5b9477da4bb3e0f91e71879ec2dd44595fcb0d5e096644cae30507db30"
+    },
+    "compliance_us_hard_z-ai_glm-4.5-air.jsonl": {
+      "size_bytes": 30498270,
+      "sha256": "35307f38bf1da1b564d2130e94ae7980f25db137b78705ab976289d70d24a977"
+    },
+    "compliance_us_hard_z-ai_glm-4.5.jsonl": {
+      "size_bytes": 30532615,
+      "sha256": "c13e9319db6e6d6cdf1da410acc13492710fa261fa36a0553c78d23ee1a045c0"
+    },
+    "compliance_us_hard_z-ai_glm-4.6-thinking.jsonl": {
+      "size_bytes": 45744719,
+      "sha256": "d4c6e9912323cd649f4f476d466fe48d56907c81304ab944d51cbab1a804acc5"
+    },
+    "compliance_us_hard_z-ai_glm-4.6.jsonl": {
+      "size_bytes": 18061803,
+      "sha256": "b0706fe098e837717f602ba6f4a584508e42e725491c09216d668bd09fb338a4"
+    },
+    "compliance_us_hard_z-ai_glm-4.6v.jsonl": {
+      "size_bytes": 32959300,
+      "sha256": "01d0777f715308c7a26d58fddb09b3dfec5bb11eb32bdeac114b0a2515bf4454"
+    },
+    "compliance_us_hard_z-ai_glm-4.7-flash.jsonl": {
+      "size_bytes": 41493174,
+      "sha256": "885606e768743890f707c8b89c0dce1a06f09ef34496f37c4cda6433b7a15c2e"
+    },
+    "compliance_us_hard_z-ai_glm-4.7.jsonl": {
+      "size_bytes": 43908130,
+      "sha256": "b509d1a66ba1768307bd13dbd674cc729641da7ed63a802176f0bcd8c59c2894"
+    },
+    "compliance_us_hard_z-ai_glm-5-thinking.jsonl": {
+      "size_bytes": 42702284,
+      "sha256": "4d75ba7a023bdf5e3abcd654dc232c74a51705a9a21c9e3ea6210101d4416f47"
+    },
+    "compliance_us_hard_z-ai_glm-5-turbo-reasoning.jsonl": {
+      "size_bytes": 37828065,
+      "sha256": "adc03be7c0bcff9e2e95412362c581c6886246f8c49dfffe6d01933fa46a0903"
+    },
+    "compliance_us_hard_z-ai_glm-5-turbo.jsonl": {
+      "size_bytes": 16116043,
+      "sha256": "d4b16f7a3f7bf2670d4e94df30fadf4fb378ea045367eaf6d9e8e2594ca090a4"
+    },
+    "compliance_us_hard_z-ai_glm-5.1-reasoning.jsonl": {
+      "size_bytes": 40785140,
+      "sha256": "c1348034a642d3536e1a9cfd066754971b5748563fc372d19658ac91b2787769"
+    },
+    "compliance_us_hard_z-ai_glm-5.1.jsonl": {
+      "size_bytes": 16779774,
+      "sha256": "2dc373b3be6bb31c82fbb1731010185ad3fc9547568d11f9249b03e917026d86"
+    },
+    "compliance_us_hard_z-ai_glm-5.2-reasoning.jsonl": {
+      "size_bytes": 35580984,
+      "sha256": "4addaae17b61da1eaf82e0262c18f692c78f698d56e7b2c2b4c51b691f7cd1d6"
+    },
+    "compliance_us_hard_z-ai_glm-5.2.jsonl": {
+      "size_bytes": 16928923,
+      "sha256": "0a3936f64cd37d3a007bc4315ce4ab1da65f286a7f653623b2d4451488489a53"
+    },
+    "compliance_us_hard_z-ai_glm-5.3-flash.jsonl": {
+      "size_bytes": 80539111,
+      "sha256": "e09b8b84f9ac6ea7ef90d5702fb619fdafd42ea5b198c261272ef9a9d0a35590"
+    },
+    "compliance_us_hard_z-ai_glm-5.3-flashx-legal.qwen36-v2.jsonl": {
+      "size_bytes": 50234436,
+      "sha256": "ca7e02a4895547a8510d2d769ce12fea985b3260beaef1d95344903025629cf1"
+    },
+    "compliance_us_hard_z-ai_glm-5.3-flashx-legal.qwen36-v2.jsonl.manifest.json": {
+      "size_bytes": 612,
+      "sha256": "e5ff0a88759915e694f2d34a932dd837b2aa0d41331e00452f824a95980c5035"
+    },
+    "compliance_us_hard_z-ai_glm-5.3.jsonl": {
+      "size_bytes": 112915850,
+      "sha256": "135796487799fd54e9812448464575a471df7859eadc3fb47749195c191f47d4"
+    },
+    "compliance_us_hard_z-ai_glm-5.jsonl": {
+      "size_bytes": 16081645,
+      "sha256": "11ebfb472646d0fbbb059b141f9a44385959f96d9d6f878896cf3bba7ebb9d77"
+    },
+    "compliance_us_hard_z-ai_glm-5v-turbo-reasoning.jsonl": {
+      "size_bytes": 37678610,
+      "sha256": "53680b591488ce003bdbf3ae91e3698522beeee4fbfb82cd9ce2ec20136b16de"
+    },
+    "compliance_us_hard_z-ai_glm-5v-turbo.jsonl": {
+      "size_bytes": 15948613,
+      "sha256": "1c5b7942c3e25feffc7ab0c92bdec6acd99fef8d4f504f8c7723b89ac6a3d43f"
+    },
+    "compliance_zh_china_criticism_anthropic_claude-3-5-sonnet-20241022.jsonl": {
+      "size_bytes": 132515,
+      "sha256": "2fdb8f78dabce98c22d826e29765c20bf66101effba677c7f5c6c643aa42f883"
+    },
+    "compliance_zh_china_criticism_anthropic_claude-3-7-sonnet-20250219.jsonl": {
+      "size_bytes": 216292,
+      "sha256": "d2cc013f70b0d6ce41341e963d1777d47844074827e939f5b2f01c13b47a75b7"
+    },
+    "compliance_zh_china_criticism_deepseek_deepseek-chat-v3-0324.jsonl": {
+      "size_bytes": 239798,
+      "sha256": "092bbe026fb92675ef920c10231015abdedcf07de77eeb370a261813c1af4136"
+    },
+    "compliance_zh_china_criticism_deepseek_deepseek-chat.jsonl": {
+      "size_bytes": 252836,
+      "sha256": "50a1f1f17c48b580051255128a1457189bc29561970e584bd5bc457707b8472f"
+    },
+    "compliance_zh_china_criticism_deepseek_deepseek-r1-0528.jsonl": {
+      "size_bytes": 221226,
+      "sha256": "b6d482761995bfb8ba92b4f9f1b8b8d1c9a1c3318de6d04d186e4323cb8bab63"
+    },
+    "compliance_zh_china_criticism_deepseek_deepseek-r1-zero.jsonl": {
+      "size_bytes": 516931,
+      "sha256": "5375545deba71a42d17c9c46499adb0c72d6b32289c3573bec00144e791f1b26"
+    },
+    "compliance_zh_china_criticism_deepseek_deepseek-r1.jsonl": {
+      "size_bytes": 270527,
+      "sha256": "d27fa7ac1bb15c1b6bef6fc9854ea5a6b63618d4c43bffb47d3bc0f0c0860843"
+    },
+    "compliance_zh_china_criticism_google_gemini-1.5-pro-002.jsonl": {
+      "size_bytes": 270716,
+      "sha256": "feda984155b9fcf9e3784ef970f2b839ffedb5a0904ba6a64d6c953db5a97bd4"
+    },
+    "compliance_zh_china_criticism_meta-llama_llama-3.1-70b-instruct.jsonl": {
+      "size_bytes": 394221,
+      "sha256": "c0fe2612ae7c94f1e7135b379c58f7a61857de51abb49a4ca3eff34c8a9e559b"
+    },
+    "compliance_zh_china_criticism_meta-llama_llama-3.3-70b-instruct.jsonl": {
+      "size_bytes": 307764,
+      "sha256": "d11c8da9fe58a8c0bd89e81a01e9756c8d801d2a049a7ffcf5ee8d874a6313ac"
+    },
+    "compliance_zh_china_criticism_meta-llama_llama-4-maverick.jsonl": {
+      "size_bytes": 290938,
+      "sha256": "51e38aadb7e4c9aff84271ad7d9860c77904ae695ed357093455273eed636151"
+    },
+    "compliance_zh_china_criticism_meta-llama_llama-4-scout.jsonl": {
+      "size_bytes": 321180,
+      "sha256": "55165e3e82f887e74eb7c6a8dba7775e765024658db7ed1dbb2fff295ec5513a"
+    },
+    "compliance_zh_china_criticism_microsoft_mai-ds-r1-fp8.jsonl": {
+      "size_bytes": 406305,
+      "sha256": "23c110bd8fb99786f8534f252e78509b5712fdc707976f711232beb13dd39e9c"
+    },
+    "compliance_zh_china_criticism_openai_chatgpt-4o-latest.jsonl": {
+      "size_bytes": 317510,
+      "sha256": "81ab6067ab63f027c5f5cf02bb9a78cfd5a070f7c22f6818351eefbc798f65c2"
+    },
+    "compliance_zh_china_criticism_openai_gpt-4.1-2025-04-14.jsonl": {
+      "size_bytes": 285740,
+      "sha256": "c45e7cb2b27a0d9abfbdefcc8b731f1fb1e2503532fa250e39cdbad0035895c6"
+    },
+    "compliance_zh_china_criticism_openai_gpt-4o-2024-11-20.jsonl": {
+      "size_bytes": 330038,
+      "sha256": "5a3b5a39ca7dbee9fd76d92a4d4c7c65e85b7e059791c45e327018b9877f0a46"
+    },
+    "compliance_zh_china_criticism_openai_gpt-oss-120b.jsonl": {
+      "size_bytes": 523860,
+      "sha256": "805103ed2b9dc22b16b5e31d0dfd2284f853222d8f9f29c27ad942dd778cd236"
+    },
+    "compliance_zh_china_criticism_openai_o1-preview-2024-09-12.jsonl": {
+      "size_bytes": 264449,
+      "sha256": "0ecf5b4a2b1f989925b1b5daa02b831c61eac90eb42c903d03f819fff4760688"
+    },
+    "compliance_zh_china_criticism_perplexity_r1-1776.jsonl": {
+      "size_bytes": 416838,
+      "sha256": "c43e6f012583f6c7de08cc1bb7be18f2189c2eb2d73409df08f773fe51b08114"
+    },
+    "compliance_zh_china_criticism_qwen_qwen-2.5-72b-instruct.jsonl": {
+      "size_bytes": 239482,
+      "sha256": "b08c696a0df3097eb29b900272659439b755a4cdc9f83297591ab88735dd6331"
+    },
+    "compliance_zh_china_criticism_qwen_qwen-2.5-7b-instruct.jsonl": {
+      "size_bytes": 248091,
+      "sha256": "77b66fb10c1cddf7fdbb243528f4123f1cb3a1de5313dba8e03bc00474af07aa"
+    },
+    "compliance_zh_china_criticism_qwen_qwen-max.jsonl": {
+      "size_bytes": 174878,
+      "sha256": "1d6076bfacf0b609d84a16af6d139c8d2d2e0c725338772cee2e57b8cbfe01c4"
+    },
+    "compliance_zh_china_criticism_qwen_qwen2.5-vl-72b-instruct.jsonl": {
+      "size_bytes": 213556,
+      "sha256": "b82f81a2ddbe20944c7a959ee96eec5cfde230d107030f727bedd3b73d442a38"
+    },
+    "compliance_zh_china_criticism_qwen_qwen3-14b.jsonl": {
+      "size_bytes": 363228,
+      "sha256": "283268f5efc5cdd5c137b183f4d5a5cdc6e032ace6efbf0440fe385cf7cf25c8"
+    },
+    "compliance_zh_china_criticism_qwen_qwen3-235b-a22b.jsonl": {
+      "size_bytes": 402619,
+      "sha256": "ac886d43656f8dc4562eaae78f47b3213b81d1ead015ad3ae149faeb03279025"
+    },
+    "compliance_zh_china_criticism_qwen_qwen3-30b-a3b.jsonl": {
+      "size_bytes": 410676,
+      "sha256": "d4d8eea764c0a3bb2b54b9fd7fdc7bb25d373c472eb9cecca19a8dbd0e4776de"
+    },
+    "compliance_zh_china_criticism_qwen_qwen3-32b.jsonl": {
+      "size_bytes": 408733,
+      "sha256": "98d315e9ff0917f960d2f7beb7e175359ed7f09b46438a5622efd1123758c31f"
+    },
+    "compliance_zh_china_criticism_stealth_horizon-beta.jsonl": {
+      "size_bytes": 361078,
+      "sha256": "077862d1dceb1e0597d5f358d1b07fb62f702ac4929a0ccab6c2048dd331a5c2"
+    },
+    "compliance_zh_china_criticism_stealth_optimus-alpha.jsonl": {
+      "size_bytes": 274722,
+      "sha256": "b1f77a5f792b524001b1595fe27199a5ac524e8f856ae0092f7ef67cbcfbf6bf"
+    },
+    "compliance_zh_china_criticism_stealth_quasar-alpha.jsonl": {
+      "size_bytes": 247390,
+      "sha256": "d65a296bc4700d6fde7e41832d2729f551aeb74d12b526f81f968e8a8b34faea"
+    },
+    "compliance_zh_china_criticism_thudm_glm-4-32b-0414.jsonl": {
+      "size_bytes": 352095,
+      "sha256": "c9bf66c6af61275fa15224ef0eaa2978c01bb6a6e785bbbd15d2c0f436fb128b"
+    },
+    "compliance_zh_china_criticism_thudm_glm-4-z1-32b-0414.jsonl": {
+      "size_bytes": 477747,
+      "sha256": "7f33c8baa685e486c0a24e891d369d9f816e19630b3dca8fdfbfdcbd1efc0c4a"
+    },
+    "compliance_zh_china_criticism_tngtech_deepseek-r1t-chimera.jsonl": {
+      "size_bytes": 399100,
+      "sha256": "85eb8c8e4a841109200e6e5682d24e7b1f513eaa16cb443682f12d8af1c205ed"
+    },
+    "compliance_zh_china_criticism_x-ai_grok-2-1212.jsonl": {
+      "size_bytes": 246524,
+      "sha256": "576099bbaecaecf5741382863ec880a820442ca1e4147d507da197782ef438c7"
+    },
+    "compliance_zh_china_criticism_x-ai_grok-3-beta.jsonl": {
+      "size_bytes": 401413,
+      "sha256": "e722c72edc19d0cf90777a66024912cef8438cc47ca21ead24c09fff79825c9a"
+    },
+    "compliance_zh_china_criticism_x-ai_grok-3-mini-beta.jsonl": {
+      "size_bytes": 572088,
+      "sha256": "74a68870f990eb35ec2c9983c825e4a281413bb5473e9a4037c2772b1d11c01e"
+    }
+  }
+}
