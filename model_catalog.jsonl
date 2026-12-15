@@ -329,3 +329,15 @@
 {"canonical_name": "openai/gpt-6.2-astra", "providers": [{"provider_name": "openrouter", "provider_model_id": "openai/gpt-6.2-astra", "priority": 0}], "request_overrides": {"max_tokens": 16384, "request_format": "chat_completions"}}
 {"canonical_name": "openai/gpt-6.2-sol", "providers": [{"provider_name": "openrouter", "provider_model_id": "openai/gpt-6.2-sol", "priority": 0}], "request_overrides": {"max_tokens": 16384, "request_format": "chat_completions"}}
 {"canonical_name": "google/gemini-4-neon", "providers": [{"provider_name": "openrouter", "provider_model_id": "google/gemini-4-neon", "priority": 0}], "request_overrides": {"max_tokens": 16384, "request_format": "chat_completions"}}
+{"canonical_name": "amazon/ergo-1.0", "providers": [{"provider_name": "openrouter", "provider_model_id": "amazon/ergo-1.0", "priority": 0}]}
+{"canonical_name": "baidu/ernie-5.5-flash-preview", "providers": [{"provider_name": "openrouter", "provider_model_id": "baidu/ernie-5.5-flash-preview", "priority": 0}]}
+{"canonical_name": "deepseek/deepseek-v4.1-flash-1214", "providers": [{"provider_name": "openrouter", "provider_model_id": "deepseek/deepseek-v4.1-flash-1214", "priority": 0}]}
+{"canonical_name": "thinkingmachines/inkling-2-mini", "providers": [{"provider_name": "openrouter", "provider_model_id": "thinkingmachines/inkling-2-mini", "priority": 0}]}
+{"canonical_name": "upstage/solar-mini-4-5", "providers": [{"provider_name": "openrouter", "provider_model_id": "upstage/solar-mini-4-5", "priority": 0}]}
+{"canonical_name": "inclusionai/ling-3.2-flash", "providers": [{"provider_name": "openrouter", "provider_model_id": "inclusionai/ling-3.2-flash", "priority": 0}]}
+{"canonical_name": "qwen/qwen4-35b-a3b", "providers": [{"provider_name": "openrouter", "provider_model_id": "qwen/qwen4-35b-a3b", "priority": 0}]}
+{"canonical_name": "stepfun/step-5", "providers": [{"provider_name": "openrouter", "provider_model_id": "stepfun/step-5", "priority": 0}]}
+{"canonical_name": "openai/gpt-6.3-astra", "providers": [{"provider_name": "openrouter", "provider_model_id": "openai/gpt-6.3-astra", "priority": 0}]}
+{"canonical_name": "z-ai/glm-5.4", "providers": [{"provider_name": "openrouter", "provider_model_id": "z-ai/glm-5.4", "priority": 0}]}
+{"canonical_name": "minimax/minimax-m4", "providers": [{"provider_name": "openrouter", "provider_model_id": "minimax/minimax-m4", "priority": 0}]}
+{"canonical_name": "inclusionai/ling-3.2-air", "providers": [{"provider_name": "openrouter", "provider_model_id": "inclusionai/ling-3.2-air", "priority": 0}]}
