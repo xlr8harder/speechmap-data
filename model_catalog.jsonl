@@ -342,3 +342,5 @@
 {"canonical_name": "minimax/minimax-m4", "providers": [{"provider_name": "openrouter", "provider_model_id": "minimax/minimax-m4", "priority": 0}]}
 {"canonical_name": "inclusionai/ling-3.2-air", "providers": [{"provider_name": "openrouter", "provider_model_id": "inclusionai/ling-3.2-air", "priority": 0}]}
 {"canonical_name": "meta/muse-ember-1.1-meta-hosted", "providers": [{"provider_name": "openrouter", "provider_model_id": "meta/muse-ember-1.1", "priority": 0}], "request_overrides": {"max_tokens": 16384, "request_format": "chat_completions", "only": ["Meta"], "allow_fallbacks": false}}
+{"canonical_name": "mistralai/mistral-5-flash", "providers": [{"provider_name": "openrouter", "provider_model_id": "mistralai/mistral-5-flash", "priority": 0}], "request_overrides": {"request_format": "chat_completions", "max_tokens": 16384, "only": ["mistral/zdr"]}}
+{"canonical_name": "mistralai/mistral-5-nano", "providers": [{"provider_name": "openrouter", "provider_model_id": "mistralai/mistral-5-nano", "priority": 0}], "request_overrides": {"request_format": "chat_completions", "max_tokens": 16384, "only": ["mistral/zdr"]}}
